@@ -1,6 +1,6 @@
 {
-  "updated_at_bj": "2026-12-26 03:28",
-  "updated_iso": "2026-12-26T03:28:43.926342+08:00",
+  "updated_at_bj": "2026-12-26 03:35",
+  "updated_iso": "2026-12-26T03:35:17.469413+08:00",
   "nmc_alerts": [
     {
       "station_key": "donggang",
@@ -18,10 +18,10 @@
       "key": "donggang",
       "label": "东岗站（长白山西景区/松江河）",
       "role": "西坡核心气象站",
-      "publish_time": "2026-12-26 02:55",
-      "temp": "-25.8",
+      "publish_time": "2026-12-26 03:00",
+      "temp": "-26.0",
       "weather": "",
-      "wind_dir": "东南风",
+      "wind_dir": "",
       "wind_power": "微风",
       "days": [
         {
@@ -86,7 +86,7 @@
       "key": "erdao",
       "label": "二道站（长白山北景区/二道白河）",
       "role": "北坡核心气象站",
-      "publish_time": "2026-12-26 02:55",
+      "publish_time": "2026-12-26 03:00",
       "temp": "-25.4",
       "weather": "",
       "wind_dir": "西南风",
@@ -154,10 +154,10 @@
       "key": "shenyang",
       "label": "沈阳站（沈阳市区）",
       "role": "返程与滑雪参考",
-      "publish_time": "2026-12-26 02:55",
-      "temp": "-22.1",
+      "publish_time": "2026-12-26 03:00",
+      "temp": "-22.2",
       "weather": "",
-      "wind_dir": "西南风",
+      "wind_dir": "东南风",
       "wind_power": "微风",
       "days": [
         {
@@ -223,7 +223,7 @@
     "elevation_m": 2189,
     "current": {
       "temp": -30,
-      "wind_kmh": 24,
+      "wind_kmh": 23,
       "wind_lv": 4,
       "gust_kmh": 54,
       "gust_lv": 7,
@@ -825,7 +825,7 @@
       "cbs_base": {
         "latitude": 42.2,
         "longitude": 127.5,
-        "generationtime_ms": 0.9732246398925781,
+        "generationtime_ms": 0.3266334533691406,
         "utc_offset_seconds": 28800,
         "timezone": "Asia/Shanghai",
         "timezone_abbreviation": "GMT+8",
@@ -838,10 +838,10 @@
           "weather_code": "wmo code"
         },
         "current": {
-          "time": "2026-12-26T03:15",
+          "time": "2026-12-26T03:30",
           "interval": 900,
           "temperature_2m": -30.1,
-          "wind_speed_10m": 9.4,
+          "wind_speed_10m": 9.5,
           "weather_code": 0
         },
         "daily_units": {
@@ -930,7 +930,7 @@
       "shenyang": {
         "latitude": 41.862915,
         "longitude": 123.43976,
-        "generationtime_ms": 0.5595684051513672,
+        "generationtime_ms": 0.17786026000976562,
         "utc_offset_seconds": 28800,
         "timezone": "Asia/Shanghai",
         "timezone_abbreviation": "GMT+8",
@@ -944,7 +944,7 @@
           "weather_code": "wmo code"
         },
         "current": {
-          "time": "2026-12-26T03:15",
+          "time": "2026-12-26T03:30",
           "interval": 900,
           "temperature_2m": -19.1,
           "wind_speed_10m": 6.7,
@@ -1037,13 +1037,6 @@
   },
   "official_notices": [
     {
-      "title": "不止天池！长白山粉雪节解锁冬日冰雪新玩法",
-      "url": "https://mp.weixin.qq.com/s/5RaqzDlPURDJPE4OiI3XYg",
-      "date": "2026-12-25",
-      "source": "长白山发布公众号",
-      "is_wechat": true
-    },
-    {
       "title": "新雪季 新升级 新期待丨第八届长白山粉雪节各项相关工作准备就绪",
       "url": "http://changbaishan.gov.cn/zwgk/zwdt/zbsyw/202612/t20261224_272701.html",
       "date": "2026-12-24",
@@ -1091,6 +1084,13 @@
       "date": "2026-12-21",
       "source": "长白山管委会 · 旅游动态",
       "is_wechat": false
+    },
+    {
+      "title": "长白天下雪 | 12月26日第八届长白山粉雪节即将启幕",
+      "url": "https://mp.weixin.qq.com/s/A7IaLCBiPtD0KPC3zpFcJA",
+      "date": "2026-12-21",
+      "source": "长白山发布公众号",
+      "is_wechat": true
     }
   ],
   "official_channels": {
