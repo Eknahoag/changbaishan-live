@@ -1,0 +1,43 @@
+name: Update Changbaishan Live Status
+
+on:
+  schedule:
+    # 每天北京时间 06:30 / 07:05 / 07:35 / 08:05 / 08:35 高频刷新（对应 07:00 官方公告窗口）
+    - cron: '30 22 * * *'
+    - cron: '5 23 * * *'
+    - cron: '35 23 * * *'
+    - cron: '5 0 * * *'
+    - cron: '35 0 * * *'
+    # 其余全天每小时自动更新一次中央气象台预警、天池高空风雪预测与管委会动态
+    - cron: '15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-and-commit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Fetch Changbaishan official alerts, Tianchi forecast & notices
+        run: python3 scripts/fetch_live_status.py
+
+      - name: Commit and push live-status.json if updated
+        run: |
+          git config user.name "cbs-live-bot"
+          git config user.email "cbs-live-bot@users.noreply.github.com"
+          git add data/live-status.json
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: auto-update Changbaishan live alerts & forecast"
+            git push
+          fi
