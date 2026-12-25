@@ -1,6 +1,6 @@
 {
-  "updated_at_bj": "2026-12-26 03:35",
-  "updated_iso": "2026-12-26T03:35:17.469413+08:00",
+  "updated_at_bj": "2026-12-26 07:56",
+  "updated_iso": "2026-12-26T07:56:24.999296+08:00",
   "nmc_alerts": [
     {
       "station_key": "donggang",
@@ -18,67 +18,67 @@
       "key": "donggang",
       "label": "东岗站（长白山西景区/松江河）",
       "role": "西坡核心气象站",
-      "publish_time": "2026-12-26 03:00",
-      "temp": "-26.0",
+      "publish_time": "2026-12-26 07:20",
+      "temp": "-29.1",
       "weather": "",
-      "wind_dir": "",
+      "wind_dir": "东南风",
       "wind_power": "微风",
       "days": [
         {
-          "date": "2026-12-25",
-          "day_weather": "",
-          "day_temp": "",
-          "day_wind": "",
-          "night_weather": "阴",
-          "night_temp": "-31"
-        },
-        {
           "date": "2026-12-26",
           "day_weather": "多云",
-          "day_temp": "-18",
+          "day_temp": "-19",
           "day_wind": "微风",
           "night_weather": "阴",
-          "night_temp": "-25"
+          "night_temp": "-24"
         },
         {
           "date": "2026-12-27",
           "day_weather": "小雪",
-          "day_temp": "-13",
+          "day_temp": "-12",
           "day_wind": "微风",
           "night_weather": "小雪",
-          "night_temp": "-19"
+          "night_temp": "-17"
         },
         {
           "date": "2026-12-28",
-          "day_weather": "阴",
+          "day_weather": "多云",
           "day_temp": "-10",
           "day_wind": "微风",
           "night_weather": "阴",
-          "night_temp": "-20"
+          "night_temp": "-18"
         },
         {
           "date": "2026-12-29",
           "day_weather": "多云",
-          "day_temp": "-10",
+          "day_temp": "-9",
           "day_wind": "微风",
-          "night_weather": "多云",
-          "night_temp": "-20"
+          "night_weather": "阴",
+          "night_temp": "-19"
         },
         {
           "date": "2026-12-30",
           "day_weather": "阴",
-          "day_temp": "-4",
+          "day_temp": "-5",
           "day_wind": "微风",
-          "night_weather": "阴",
-          "night_temp": "-10"
+          "night_weather": "小雪",
+          "night_temp": "-12"
         },
         {
           "date": "2026-12-31",
+          "day_weather": "中雪",
+          "day_temp": "-4",
+          "day_wind": "微风",
+          "night_weather": "中雪",
+          "night_temp": "-20"
+        },
+        {
+          "date": "2027-01-01",
           "day_weather": "小雪",
-          "day_temp": "-6",
+          "day_temp": "-13",
           "day_wind": "微风",
           "night_weather": "小雪",
-          "night_temp": "-19"
+          "night_temp": "-26"
         }
       ]
     },
@@ -86,27 +86,19 @@
       "key": "erdao",
       "label": "二道站（长白山北景区/二道白河）",
       "role": "北坡核心气象站",
-      "publish_time": "2026-12-26 03:00",
-      "temp": "-25.4",
+      "publish_time": "2026-12-26 07:20",
+      "temp": "-25.2",
       "weather": "",
       "wind_dir": "西南风",
-      "wind_power": "微风",
+      "wind_power": "3级",
       "days": [
-        {
-          "date": "2026-12-25",
-          "day_weather": "",
-          "day_temp": "",
-          "day_wind": "",
-          "night_weather": "多云",
-          "night_temp": "-34"
-        },
         {
           "date": "2026-12-26",
           "day_weather": "多云",
           "day_temp": "-18",
           "day_wind": "微风",
           "night_weather": "多云",
-          "night_temp": "-24"
+          "night_temp": "-27"
         },
         {
           "date": "2026-12-27",
@@ -121,32 +113,40 @@
           "day_weather": "多云",
           "day_temp": "-9",
           "day_wind": "微风",
-          "night_weather": "多云",
-          "night_temp": "-20"
+          "night_weather": "阴",
+          "night_temp": "-21"
         },
         {
           "date": "2026-12-29",
           "day_weather": "多云",
-          "day_temp": "-9",
+          "day_temp": "-8",
           "day_wind": "3~4级",
           "night_weather": "多云",
-          "night_temp": "-20"
+          "night_temp": "-21"
         },
         {
           "date": "2026-12-30",
-          "day_weather": "阴",
-          "day_temp": "-5",
+          "day_weather": "多云",
+          "day_temp": "-2",
           "day_wind": "微风",
-          "night_weather": "阴",
-          "night_temp": "-11"
+          "night_weather": "小雪",
+          "night_temp": "-16"
         },
         {
           "date": "2026-12-31",
+          "day_weather": "中雪",
+          "day_temp": "-4",
+          "day_wind": "微风",
+          "night_weather": "中雪",
+          "night_temp": "-19"
+        },
+        {
+          "date": "2027-01-01",
           "day_weather": "小雪",
-          "day_temp": "-7",
+          "day_temp": "-19",
           "day_wind": "微风",
           "night_weather": "小雪",
-          "night_temp": "-22"
+          "night_temp": "-27"
         }
       ]
     },
@@ -154,27 +154,19 @@
       "key": "shenyang",
       "label": "沈阳站（沈阳市区）",
       "role": "返程与滑雪参考",
-      "publish_time": "2026-12-26 03:00",
-      "temp": "-22.2",
+      "publish_time": "2026-12-26 07:20",
+      "temp": "-23.3",
       "weather": "",
-      "wind_dir": "东南风",
+      "wind_dir": "西南风",
       "wind_power": "微风",
       "days": [
         {
-          "date": "2026-12-25",
-          "day_weather": "",
-          "day_temp": "",
-          "day_wind": "",
-          "night_weather": "晴",
-          "night_temp": "-24"
-        },
-        {
           "date": "2026-12-26",
           "day_weather": "晴",
-          "day_temp": "-10",
+          "day_temp": "-11",
           "day_wind": "微风",
           "night_weather": "晴",
-          "night_temp": "-19"
+          "night_temp": "-22"
         },
         {
           "date": "2026-12-27",
@@ -215,6 +207,14 @@
           "day_wind": "3~4级",
           "night_weather": "多云",
           "night_temp": "-17"
+        },
+        {
+          "date": "2027-01-01",
+          "day_weather": "小雪",
+          "day_temp": "-10",
+          "day_wind": "3~4级",
+          "night_weather": "晴",
+          "night_temp": "-20"
         }
       ]
     }
@@ -222,11 +222,11 @@
   "tianchi": {
     "elevation_m": 2189,
     "current": {
-      "temp": -30,
-      "wind_kmh": 23,
+      "temp": -29,
+      "wind_kmh": 21,
       "wind_lv": 4,
-      "gust_kmh": 54,
-      "gust_lv": 7,
+      "gust_kmh": 49,
+      "gust_lv": 6,
       "weather_code": 0
     },
     "days": [
@@ -237,12 +237,12 @@
         "temp_max": -27,
         "wind_max_kmh": 27,
         "wind_max_lv": 4,
-        "gust_max_kmh": 60,
+        "gust_max_kmh": 56,
         "gust_max_lv": 7,
         "day_gust_max_kmh": 48,
         "day_gust_max_lv": 6,
         "snow_sum_cm": 0.0,
-        "vis_min_km": 11.9,
+        "vis_min_km": 7.3,
         "low_cloud_avg": 3,
         "prob": {
           "west_prob": 88,
@@ -258,7 +258,7 @@
             "hour": "09:00",
             "temp": -28,
             "wind_lv": 3,
-            "gust_kmh": 45,
+            "gust_kmh": 46,
             "gust_lv": 6,
             "snow_cm": 0.0
           },
@@ -266,7 +266,7 @@
             "hour": "11:00",
             "temp": -27,
             "wind_lv": 3,
-            "gust_kmh": 42,
+            "gust_kmh": 44,
             "gust_lv": 6,
             "snow_cm": 0.0
           },
@@ -274,15 +274,15 @@
             "hour": "13:00",
             "temp": -28,
             "wind_lv": 4,
-            "gust_kmh": 38,
-            "gust_lv": 5,
+            "gust_kmh": 41,
+            "gust_lv": 6,
             "snow_cm": 0.0
           },
           {
             "hour": "15:00",
-            "temp": -30,
+            "temp": -29,
             "wind_lv": 4,
-            "gust_kmh": 41,
+            "gust_kmh": 43,
             "gust_lv": 6,
             "snow_cm": 0.0
           }
@@ -295,13 +295,13 @@
         "temp_max": -23,
         "wind_max_kmh": 38,
         "wind_max_lv": 5,
-        "gust_max_kmh": 81,
+        "gust_max_kmh": 83,
         "gust_max_lv": 9,
         "day_gust_max_kmh": 77,
         "day_gust_max_lv": 9,
-        "snow_sum_cm": 1.75,
+        "snow_sum_cm": 1.61,
         "vis_min_km": 1.0,
-        "low_cloud_avg": 33,
+        "low_cloud_avg": 30,
         "prob": {
           "west_prob": 12,
           "north_prob": 22,
@@ -309,7 +309,7 @@
           "tag": "🔴 关闭风险极高",
           "reasons": [
             "白天瞬时阵风 77km/h (9级·极高风险)",
-            "小雪 1.8cm",
+            "小雪 1.6cm",
             "低能见度 (1.0km·易起雾)"
           ]
         },
@@ -318,7 +318,7 @@
             "hour": "09:00",
             "temp": -27,
             "wind_lv": 5,
-            "gust_kmh": 67,
+            "gust_kmh": 69,
             "gust_lv": 8,
             "snow_cm": 0.0
           },
@@ -326,7 +326,7 @@
             "hour": "11:00",
             "temp": -25,
             "wind_lv": 5,
-            "gust_kmh": 71,
+            "gust_kmh": 72,
             "gust_lv": 8,
             "snow_cm": 0.0
           },
@@ -344,7 +344,7 @@
             "wind_lv": 5,
             "gust_kmh": 72,
             "gust_lv": 8,
-            "snow_cm": 0.07
+            "snow_cm": 0.0
           }
         ]
       },
@@ -355,95 +355,36 @@
         "temp_max": -22,
         "wind_max_kmh": 31,
         "wind_max_lv": 5,
-        "gust_max_kmh": 74,
-        "gust_max_lv": 8,
-        "day_gust_max_kmh": 72,
-        "day_gust_max_lv": 8,
-        "snow_sum_cm": 0.21,
-        "vis_min_km": 0.2,
-        "low_cloud_avg": 35,
-        "prob": {
-          "west_prob": 44,
-          "north_prob": 54,
-          "level": "mid",
-          "tag": "🟡 摇摆观望日",
-          "reasons": [
-            "白天瞬时阵风 72km/h (8级·大风)",
-            "低能见度 (0.2km·易起雾)"
-          ]
-        },
-        "slots": [
-          {
-            "hour": "09:00",
-            "temp": -23,
-            "wind_lv": 4,
-            "gust_kmh": 72,
-            "gust_lv": 8,
-            "snow_cm": 0.0
-          },
-          {
-            "hour": "11:00",
-            "temp": -22,
-            "wind_lv": 4,
-            "gust_kmh": 60,
-            "gust_lv": 7,
-            "snow_cm": 0.0
-          },
-          {
-            "hour": "13:00",
-            "temp": -22,
-            "wind_lv": 4,
-            "gust_kmh": 53,
-            "gust_lv": 7,
-            "snow_cm": 0.0
-          },
-          {
-            "hour": "15:00",
-            "temp": -23,
-            "wind_lv": 4,
-            "gust_kmh": 54,
-            "gust_lv": 7,
-            "snow_cm": 0.0
-          }
-        ]
-      },
-      {
-        "date": "2026-12-29",
-        "weather_code": 71,
-        "temp_min": -26,
-        "temp_max": -21,
-        "wind_max_kmh": 24,
-        "wind_max_lv": 4,
-        "gust_max_kmh": 84,
+        "gust_max_kmh": 81,
         "gust_max_lv": 9,
-        "day_gust_max_kmh": 79,
+        "day_gust_max_kmh": 81,
         "day_gust_max_lv": 9,
-        "snow_sum_cm": 0.07,
-        "vis_min_km": 0.2,
-        "low_cloud_avg": 62,
+        "snow_sum_cm": 0.21,
+        "vis_min_km": 0.1,
+        "low_cloud_avg": 35,
         "prob": {
           "west_prob": 30,
           "north_prob": 40,
           "level": "low",
           "tag": "🔴 关闭风险极高",
           "reasons": [
-            "白天瞬时阵风 79km/h (9级·极高风险)",
-            "低能见度 (0.2km·易起雾)"
+            "白天瞬时阵风 81km/h (9级·极高风险)",
+            "低能见度 (0.1km·易起雾)"
           ]
         },
         "slots": [
           {
             "hour": "09:00",
-            "temp": -24,
+            "temp": -23,
             "wind_lv": 4,
-            "gust_kmh": 74,
-            "gust_lv": 8,
+            "gust_kmh": 81,
+            "gust_lv": 9,
             "snow_cm": 0.0
           },
           {
             "hour": "11:00",
             "temp": -22,
-            "wind_lv": 3,
+            "wind_lv": 4,
             "gust_kmh": 73,
             "gust_lv": 8,
             "snow_cm": 0.0
@@ -452,7 +393,66 @@
             "hour": "13:00",
             "temp": -22,
             "wind_lv": 4,
-            "gust_kmh": 76,
+            "gust_kmh": 58,
+            "gust_lv": 7,
+            "snow_cm": 0.0
+          },
+          {
+            "hour": "15:00",
+            "temp": -23,
+            "wind_lv": 4,
+            "gust_kmh": 53,
+            "gust_lv": 7,
+            "snow_cm": 0.0
+          }
+        ]
+      },
+      {
+        "date": "2026-12-29",
+        "weather_code": 45,
+        "temp_min": -27,
+        "temp_max": -22,
+        "wind_max_kmh": 26,
+        "wind_max_lv": 4,
+        "gust_max_kmh": 90,
+        "gust_max_lv": 10,
+        "day_gust_max_kmh": 85,
+        "day_gust_max_lv": 9,
+        "snow_sum_cm": 0.0,
+        "vis_min_km": 0.2,
+        "low_cloud_avg": 71,
+        "prob": {
+          "west_prob": 30,
+          "north_prob": 40,
+          "level": "low",
+          "tag": "🔴 关闭风险极高",
+          "reasons": [
+            "白天瞬时阵风 85km/h (9级·极高风险)",
+            "低能见度 (0.2km·易起雾)"
+          ]
+        },
+        "slots": [
+          {
+            "hour": "09:00",
+            "temp": -24,
+            "wind_lv": 4,
+            "gust_kmh": 73,
+            "gust_lv": 8,
+            "snow_cm": 0.0
+          },
+          {
+            "hour": "11:00",
+            "temp": -22,
+            "wind_lv": 4,
+            "gust_kmh": 73,
+            "gust_lv": 8,
+            "snow_cm": 0.0
+          },
+          {
+            "hour": "13:00",
+            "temp": -22,
+            "wind_lv": 4,
+            "gust_kmh": 80,
             "gust_lv": 9,
             "snow_cm": 0.0
           },
@@ -460,7 +460,7 @@
             "hour": "15:00",
             "temp": -22,
             "wind_lv": 4,
-            "gust_kmh": 78,
+            "gust_kmh": 82,
             "gust_lv": 9,
             "snow_cm": 0.0
           }
@@ -469,32 +469,32 @@
       {
         "date": "2026-12-30",
         "weather_code": 3,
-        "temp_min": -24,
-        "temp_max": -14,
-        "wind_max_kmh": 22,
-        "wind_max_lv": 4,
+        "temp_min": -25,
+        "temp_max": -15,
+        "wind_max_kmh": 19,
+        "wind_max_lv": 3,
         "gust_max_kmh": 84,
         "gust_max_lv": 9,
-        "day_gust_max_kmh": 60,
-        "day_gust_max_lv": 7,
+        "day_gust_max_kmh": 63,
+        "day_gust_max_lv": 8,
         "snow_sum_cm": 0.0,
-        "vis_min_km": 52.3,
+        "vis_min_km": 56.8,
         "low_cloud_avg": 0,
         "prob": {
-          "west_prob": 70,
-          "north_prob": 80,
-          "level": "high",
-          "tag": "🟢 较利开放窗口",
+          "west_prob": 54,
+          "north_prob": 64,
+          "level": "mid",
+          "tag": "🟡 摇摆观望日",
           "reasons": [
-            "白天阵风 60km/h (7级)"
+            "白天瞬时阵风 63km/h (8级·大风)"
           ]
         },
         "slots": [
           {
             "hour": "09:00",
-            "temp": -18,
+            "temp": -19,
             "wind_lv": 2,
-            "gust_kmh": 55,
+            "gust_kmh": 58,
             "gust_lv": 7,
             "snow_cm": 0.0
           },
@@ -502,7 +502,7 @@
             "hour": "11:00",
             "temp": -15,
             "wind_lv": 2,
-            "gust_kmh": 45,
+            "gust_kmh": 48,
             "gust_lv": 6,
             "snow_cm": 0.0
           },
@@ -510,15 +510,15 @@
             "hour": "13:00",
             "temp": -15,
             "wind_lv": 2,
-            "gust_kmh": 42,
+            "gust_kmh": 45,
             "gust_lv": 6,
             "snow_cm": 0.0
           },
           {
             "hour": "15:00",
-            "temp": -17,
+            "temp": -18,
             "wind_lv": 2,
-            "gust_kmh": 40,
+            "gust_kmh": 42,
             "gust_lv": 6,
             "snow_cm": 0.0
           }
@@ -527,24 +527,24 @@
       {
         "date": "2026-12-31",
         "weather_code": 73,
-        "temp_min": -26,
+        "temp_min": -25,
         "temp_max": -13,
-        "wind_max_kmh": 10,
+        "wind_max_kmh": 11,
         "wind_max_lv": 2,
-        "gust_max_kmh": 46,
+        "gust_max_kmh": 47,
         "gust_max_lv": 6,
-        "day_gust_max_kmh": 46,
+        "day_gust_max_kmh": 47,
         "day_gust_max_lv": 6,
-        "snow_sum_cm": 5.25,
+        "snow_sum_cm": 6.09,
         "vis_min_km": 1.4,
-        "low_cloud_avg": 83,
+        "low_cloud_avg": 81,
         "prob": {
           "west_prob": 42,
           "north_prob": 52,
           "level": "mid",
           "tag": "🟡 摇摆观望日",
           "reasons": [
-            "全天降雪 5.2cm (中大雪易封路)",
+            "全天降雪 6.1cm (中大雪易封路)",
             "低能见度 (1.4km·易起雾)"
           ]
         },
@@ -553,150 +553,152 @@
             "hour": "09:00",
             "temp": -15,
             "wind_lv": 2,
-            "gust_kmh": 43,
+            "gust_kmh": 46,
             "gust_lv": 6,
-            "snow_cm": 0.21
+            "snow_cm": 0.28
           },
           {
             "hour": "11:00",
             "temp": -14,
             "wind_lv": 2,
-            "gust_kmh": 46,
+            "gust_kmh": 47,
             "gust_lv": 6,
-            "snow_cm": 0.21
+            "snow_cm": 0.28
           },
           {
             "hour": "13:00",
-            "temp": -14,
+            "temp": -13,
             "wind_lv": 2,
-            "gust_kmh": 43,
+            "gust_kmh": 44,
             "gust_lv": 6,
-            "snow_cm": 0.28
+            "snow_cm": 0.42
           },
           {
             "hour": "15:00",
-            "temp": -13,
+            "temp": -14,
             "wind_lv": 2,
-            "gust_kmh": 43,
+            "gust_kmh": 40,
             "gust_lv": 6,
-            "snow_cm": 0.28
+            "snow_cm": 0.42
           }
         ]
       },
       {
         "date": "2027-01-01",
         "weather_code": 73,
-        "temp_min": -32,
+        "temp_min": -34,
         "temp_max": -14,
-        "wind_max_kmh": 23,
+        "wind_max_kmh": 28,
         "wind_max_lv": 4,
-        "gust_max_kmh": 74,
-        "gust_max_lv": 8,
-        "day_gust_max_kmh": 74,
-        "day_gust_max_lv": 8,
-        "snow_sum_cm": 5.67,
-        "vis_min_km": 0.4,
-        "low_cloud_avg": 99,
+        "gust_max_kmh": 90,
+        "gust_max_lv": 10,
+        "day_gust_max_kmh": 89,
+        "day_gust_max_lv": 9,
+        "snow_sum_cm": 3.57,
+        "vis_min_km": 0.3,
+        "low_cloud_avg": 96,
         "prob": {
           "west_prob": 8,
           "north_prob": 18,
           "level": "low",
           "tag": "🔴 关闭风险极高",
           "reasons": [
-            "白天瞬时阵风 74km/h (8级·大风)",
-            "全天降雪 5.7cm (中大雪易封路)",
-            "低能见度 (0.4km·易起雾)"
+            "白天瞬时阵风 89km/h (9级·极高风险)",
+            "降雪 3.6cm (雪路风险)",
+            "低能见度 (0.3km·易起雾)"
           ]
         },
         "slots": [
           {
             "hour": "09:00",
-            "temp": -32,
+            "temp": -33,
             "wind_lv": 4,
-            "gust_kmh": 72,
-            "gust_lv": 8,
-            "snow_cm": 0.28
+            "gust_kmh": 83,
+            "gust_lv": 9,
+            "snow_cm": 0.07
           },
           {
             "hour": "11:00",
-            "temp": -31,
+            "temp": -33,
             "wind_lv": 4,
-            "gust_kmh": 74,
-            "gust_lv": 8,
-            "snow_cm": 0.28
+            "gust_kmh": 85,
+            "gust_lv": 9,
+            "snow_cm": 0.07
           },
           {
             "hour": "13:00",
-            "temp": -30,
+            "temp": -32,
             "wind_lv": 4,
-            "gust_kmh": 74,
-            "gust_lv": 8,
-            "snow_cm": 0.28
+            "gust_kmh": 86,
+            "gust_lv": 9,
+            "snow_cm": 0.07
           },
           {
             "hour": "15:00",
-            "temp": -30,
+            "temp": -32,
             "wind_lv": 4,
-            "gust_kmh": 74,
-            "gust_lv": 8,
-            "snow_cm": 0.21
+            "gust_kmh": 88,
+            "gust_lv": 9,
+            "snow_cm": 0.07
           }
         ]
       },
       {
         "date": "2027-01-02",
         "weather_code": 71,
-        "temp_min": -30,
-        "temp_max": -17,
-        "wind_max_kmh": 15,
-        "wind_max_lv": 3,
-        "gust_max_kmh": 66,
-        "gust_max_lv": 8,
-        "day_gust_max_kmh": 49,
-        "day_gust_max_lv": 6,
-        "snow_sum_cm": 0.21,
-        "vis_min_km": 2.6,
-        "low_cloud_avg": 75,
+        "temp_min": -33,
+        "temp_max": -27,
+        "wind_max_kmh": 24,
+        "wind_max_lv": 4,
+        "gust_max_kmh": 89,
+        "gust_max_lv": 9,
+        "day_gust_max_kmh": 76,
+        "day_gust_max_lv": 9,
+        "snow_sum_cm": 0.63,
+        "vis_min_km": 0.9,
+        "low_cloud_avg": 39,
         "prob": {
-          "west_prob": 88,
-          "north_prob": 95,
-          "level": "high",
-          "tag": "🟢 较利开放窗口",
+          "west_prob": 20,
+          "north_prob": 30,
+          "level": "low",
+          "tag": "🔴 关闭风险极高",
           "reasons": [
-            "风雪较温和，视野相对有利"
+            "白天瞬时阵风 76km/h (9级·极高风险)",
+            "小雪 0.6cm",
+            "低能见度 (0.9km·易起雾)"
           ]
         },
         "slots": [
           {
             "hour": "09:00",
-            "temp": -19,
-            "wind_lv": 2,
-            "gust_kmh": 46,
-            "gust_lv": 6,
+            "temp": -29,
+            "wind_lv": 3,
+            "gust_kmh": 74,
+            "gust_lv": 8,
             "snow_cm": 0.0
           },
           {
             "hour": "11:00",
-            "temp": -19,
-            "wind_lv": 2,
-            "gust_kmh": 38,
-            "gust_lv": 5,
+            "temp": -28,
+            "wind_lv": 3,
+            "gust_kmh": 71,
+            "gust_lv": 8,
             "snow_cm": 0.0
           },
           {
             "hour": "13:00",
-            "temp": -19,
-            "wind_lv": 2,
-            "gust_kmh": 32,
-            "gust_lv": 5,
+            "temp": -28,
+            "wind_lv": 3,
+            "gust_kmh": 68,
+            "gust_lv": 8,
             "snow_cm": 0.0
           },
           {
             "hour": "15:00",
-            "temp": -21,
-            "wind_lv": 2,
-            "gust_kmh": 28,
-            "gust_lv": 4,
+            "temp": -28,
+            "wind_lv": 3,
+            "gust_kmh": 64,
+            "gust_lv": 8,
             "snow_cm": 0.0
           }
         ]
@@ -704,25 +706,85 @@
       {
         "date": "2027-01-03",
         "weather_code": 71,
-        "temp_min": -30,
-        "temp_max": -23,
+        "temp_min": -33,
+        "temp_max": -26,
         "wind_max_kmh": 23,
         "wind_max_lv": 4,
-        "gust_max_kmh": 74,
-        "gust_max_lv": 8,
-        "day_gust_max_kmh": 67,
+        "gust_max_kmh": 76,
+        "gust_max_lv": 9,
+        "day_gust_max_kmh": 71,
         "day_gust_max_lv": 8,
-        "snow_sum_cm": 1.47,
-        "vis_min_km": 0.2,
-        "low_cloud_avg": 92,
+        "snow_sum_cm": 0.84,
+        "vis_min_km": 0.8,
+        "low_cloud_avg": 56,
         "prob": {
           "west_prob": 34,
           "north_prob": 44,
           "level": "low",
           "tag": "🔴 关闭风险极高",
           "reasons": [
-            "白天瞬时阵风 67km/h (8级·大风)",
-            "小雪 1.5cm",
+            "白天瞬时阵风 71km/h (8级·大风)",
+            "小雪 0.8cm",
+            "低能见度 (0.8km·易起雾)"
+          ]
+        },
+        "slots": [
+          {
+            "hour": "09:00",
+            "temp": -29,
+            "wind_lv": 3,
+            "gust_kmh": 70,
+            "gust_lv": 8,
+            "snow_cm": 0.0
+          },
+          {
+            "hour": "11:00",
+            "temp": -28,
+            "wind_lv": 3,
+            "gust_kmh": 69,
+            "gust_lv": 8,
+            "snow_cm": 0.0
+          },
+          {
+            "hour": "13:00",
+            "temp": -27,
+            "wind_lv": 3,
+            "gust_kmh": 68,
+            "gust_lv": 8,
+            "snow_cm": 0.0
+          },
+          {
+            "hour": "15:00",
+            "temp": -26,
+            "wind_lv": 3,
+            "gust_kmh": 69,
+            "gust_lv": 8,
+            "snow_cm": 0.07
+          }
+        ]
+      },
+      {
+        "date": "2027-01-04",
+        "weather_code": 71,
+        "temp_min": -29,
+        "temp_max": -23,
+        "wind_max_kmh": 24,
+        "wind_max_lv": 4,
+        "gust_max_kmh": 74,
+        "gust_max_lv": 8,
+        "day_gust_max_kmh": 74,
+        "day_gust_max_lv": 8,
+        "snow_sum_cm": 1.26,
+        "vis_min_km": 0.2,
+        "low_cloud_avg": 87,
+        "prob": {
+          "west_prob": 34,
+          "north_prob": 44,
+          "level": "low",
+          "tag": "🔴 关闭风险极高",
+          "reasons": [
+            "白天瞬时阵风 74km/h (8级·大风)",
+            "小雪 1.3cm",
             "低能见度 (0.2km·易起雾)"
           ]
         },
@@ -731,7 +793,7 @@
             "hour": "09:00",
             "temp": -25,
             "wind_lv": 3,
-            "gust_kmh": 63,
+            "gust_kmh": 73,
             "gust_lv": 8,
             "snow_cm": 0.07
           },
@@ -739,82 +801,23 @@
             "hour": "11:00",
             "temp": -24,
             "wind_lv": 3,
-            "gust_kmh": 64,
+            "gust_kmh": 71,
             "gust_lv": 8,
             "snow_cm": 0.07
           },
           {
             "hour": "13:00",
-            "temp": -23,
+            "temp": -24,
             "wind_lv": 3,
-            "gust_kmh": 64,
+            "gust_kmh": 68,
             "gust_lv": 8,
             "snow_cm": 0.07
           },
           {
             "hour": "15:00",
-            "temp": -23,
+            "temp": -24,
             "wind_lv": 3,
             "gust_kmh": 66,
-            "gust_lv": 8,
-            "snow_cm": 0.14
-          }
-        ]
-      },
-      {
-        "date": "2027-01-04",
-        "weather_code": 71,
-        "temp_min": -25,
-        "temp_max": -19,
-        "wind_max_kmh": 21,
-        "wind_max_lv": 4,
-        "gust_max_kmh": 78,
-        "gust_max_lv": 9,
-        "day_gust_max_kmh": 78,
-        "day_gust_max_lv": 9,
-        "snow_sum_cm": 0.21,
-        "vis_min_km": 0.5,
-        "low_cloud_avg": 64,
-        "prob": {
-          "west_prob": 30,
-          "north_prob": 40,
-          "level": "low",
-          "tag": "🔴 关闭风险极高",
-          "reasons": [
-            "白天瞬时阵风 78km/h (9级·极高风险)",
-            "低能见度 (0.5km·易起雾)"
-          ]
-        },
-        "slots": [
-          {
-            "hour": "09:00",
-            "temp": -22,
-            "wind_lv": 3,
-            "gust_kmh": 78,
-            "gust_lv": 9,
-            "snow_cm": 0.0
-          },
-          {
-            "hour": "11:00",
-            "temp": -21,
-            "wind_lv": 3,
-            "gust_kmh": 76,
-            "gust_lv": 9,
-            "snow_cm": 0.0
-          },
-          {
-            "hour": "13:00",
-            "temp": -20,
-            "wind_lv": 3,
-            "gust_kmh": 73,
-            "gust_lv": 8,
-            "snow_cm": 0.0
-          },
-          {
-            "hour": "15:00",
-            "temp": -20,
-            "wind_lv": 3,
-            "gust_kmh": 70,
             "gust_lv": 8,
             "snow_cm": 0.0
           }
@@ -825,7 +828,7 @@
       "cbs_base": {
         "latitude": 42.2,
         "longitude": 127.5,
-        "generationtime_ms": 0.3266334533691406,
+        "generationtime_ms": 0.8643865585327148,
         "utc_offset_seconds": 28800,
         "timezone": "Asia/Shanghai",
         "timezone_abbreviation": "GMT+8",
@@ -838,10 +841,10 @@
           "weather_code": "wmo code"
         },
         "current": {
-          "time": "2026-12-26T03:30",
+          "time": "2026-12-26T07:45",
           "interval": 900,
-          "temperature_2m": -30.1,
-          "wind_speed_10m": 9.5,
+          "temperature_2m": -29.4,
+          "wind_speed_10m": 10.0,
           "weather_code": 0
         },
         "daily_units": {
@@ -879,39 +882,39 @@
           ],
           "temperature_2m_max": [
             -20.3,
-            -13.7,
+            -14.0,
             -11.5,
             -9.1,
-            -5.3,
-            -2.2,
-            -12.6,
-            -17.6,
-            -12.3,
-            -7.8
+            -5.2,
+            -2.7,
+            -10.4,
+            -19.0,
+            -14.6,
+            -12.0
           ],
           "temperature_2m_min": [
-            -30.4,
+            -30.5,
             -26.5,
             -20.6,
-            -19.3,
-            -18.1,
-            -17.9,
-            -24.8,
-            -31.9,
-            -31.9,
-            -19.4
+            -19.9,
+            -18.9,
+            -15.7,
+            -23.3,
+            -31.4,
+            -31.4,
+            -26.9
           ],
           "wind_speed_10m_max": [
-            13.5,
+            13.0,
             17.5,
             12.9,
-            15.0,
-            11.4,
-            13.8,
-            18.8,
-            6.8,
+            15.2,
+            12.1,
             13.3,
-            10.2
+            21.4,
+            10.6,
+            13.7,
+            11.5
           ],
           "snowfall_sum": [
             0.0,
@@ -919,18 +922,18 @@
             0.0,
             0.0,
             0.0,
-            4.2,
-            6.09,
+            3.15,
+            2.94,
             0.63,
-            0.84,
-            0.42
+            0.63,
+            0.21
           ]
         }
       },
       "shenyang": {
         "latitude": 41.862915,
         "longitude": 123.43976,
-        "generationtime_ms": 0.17786026000976562,
+        "generationtime_ms": 0.4189014434814453,
         "utc_offset_seconds": 28800,
         "timezone": "Asia/Shanghai",
         "timezone_abbreviation": "GMT+8",
@@ -944,10 +947,10 @@
           "weather_code": "wmo code"
         },
         "current": {
-          "time": "2026-12-26T03:30",
+          "time": "2026-12-26T07:45",
           "interval": 900,
           "temperature_2m": -19.1,
-          "wind_speed_10m": 6.7,
+          "wind_speed_10m": 8.0,
           "weather_code": 0
         },
         "daily_units": {
@@ -972,52 +975,52 @@
             "2027-01-04"
           ],
           "weather_code": [
-            1,
+            2,
             2,
             1,
             1,
             3,
-            86,
-            3,
-            2,
-            3,
-            2
+            85,
+            0,
+            0,
+            1,
+            0
           ],
           "temperature_2m_max": [
-            -12.1,
+            -12.2,
             -5.1,
-            -4.5,
-            -2.4,
-            2.1,
-            -0.1,
-            -12.8,
-            -12.9,
-            -4.8,
-            -3.6
+            -4.9,
+            -2.8,
+            2.0,
+            -0.3,
+            -13.0,
+            -14.7,
+            -8.0,
+            -9.4
           ],
           "temperature_2m_min": [
-            -19.6,
-            -16.0,
-            -13.5,
+            -19.5,
+            -16.1,
             -13.1,
-            -10.4,
-            -16.9,
-            -16.9,
-            -20.7,
-            -17.1,
-            -14.6
+            -13.1,
+            -10.3,
+            -16.6,
+            -19.3,
+            -22.8,
+            -19.8,
+            -19.4
           ],
           "wind_speed_10m_max": [
-            10.0,
+            10.5,
             13.5,
-            10.1,
-            8.2,
-            16.3,
-            18.0,
-            24.2,
-            8.7,
+            10.5,
+            9.3,
+            17.0,
+            21.9,
+            18.5,
             7.8,
-            9.1
+            8.5,
+            5.5
           ],
           "snowfall_sum": [
             0.0,
@@ -1025,7 +1028,7 @@
             0.0,
             0.0,
             0.0,
-            7.14,
+            6.3,
             0.0,
             0.0,
             0.0,
