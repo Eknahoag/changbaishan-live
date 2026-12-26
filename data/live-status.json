@@ -1,6 +1,6 @@
 {
-  "updated_at_bj": "2026-12-26 11:18",
-  "updated_iso": "2026-12-26T11:18:39.359338+08:00",
+  "updated_at_bj": "2026-12-26 13:09",
+  "updated_iso": "2026-12-26T13:09:21.693182+08:00",
   "nmc_alerts": [
     {
       "station_key": "donggang",
@@ -18,11 +18,11 @@
       "key": "donggang",
       "label": "东岗站（长白山西景区/松江河）",
       "role": "西坡核心气象站",
-      "publish_time": "2026-12-26 10:45",
-      "temp": "-21.3",
+      "publish_time": "2026-12-26 12:35",
+      "temp": "-19.7",
       "weather": "",
       "wind_dir": "西南风",
-      "wind_power": "微风",
+      "wind_power": "3级",
       "days": [
         {
           "date": "2026-12-26",
@@ -86,8 +86,8 @@
       "key": "erdao",
       "label": "二道站（长白山北景区/二道白河）",
       "role": "北坡核心气象站",
-      "publish_time": "2026-12-26 10:45",
-      "temp": "-20.1",
+      "publish_time": "2026-12-26 12:35",
+      "temp": "-18.2",
       "weather": "",
       "wind_dir": "西南风",
       "wind_power": "3级",
@@ -154,11 +154,11 @@
       "key": "shenyang",
       "label": "沈阳站（沈阳市区）",
       "role": "返程与滑雪参考",
-      "publish_time": "2026-12-26 10:45",
-      "temp": "-13.6",
+      "publish_time": "2026-12-26 12:35",
+      "temp": "-11.8",
       "weather": "",
       "wind_dir": "西南风",
-      "wind_power": "3级",
+      "wind_power": "微风",
       "days": [
         {
           "date": "2026-12-26",
@@ -223,8 +223,8 @@
     "elevation_m": 2189,
     "current": {
       "temp": -27,
-      "wind_kmh": 20,
-      "wind_lv": 3,
+      "wind_kmh": 22,
+      "wind_lv": 4,
       "gust_kmh": 44,
       "gust_lv": 6,
       "weather_code": 0
@@ -234,8 +234,8 @@
         "date": "2026-12-26",
         "weather_code": 1,
         "temp_min": -32,
-        "temp_max": -27,
-        "wind_max_kmh": 27,
+        "temp_max": -26,
+        "wind_max_kmh": 26,
         "wind_max_lv": 4,
         "gust_max_kmh": 56,
         "gust_max_lv": 7,
@@ -256,15 +256,15 @@
         "slots": [
           {
             "hour": "09:00",
-            "temp": -27,
-            "wind_lv": 3,
+            "temp": -28,
+            "wind_lv": 4,
             "gust_kmh": 44,
             "gust_lv": 6,
             "snow_cm": 0.0
           },
           {
             "hour": "11:00",
-            "temp": -27,
+            "temp": -26,
             "wind_lv": 3,
             "gust_kmh": 44,
             "gust_lv": 6,
@@ -272,7 +272,7 @@
           },
           {
             "hour": "13:00",
-            "temp": -28,
+            "temp": -27,
             "wind_lv": 4,
             "gust_kmh": 44,
             "gust_lv": 6,
@@ -299,7 +299,7 @@
         "gust_max_lv": 9,
         "day_gust_max_kmh": 79,
         "day_gust_max_lv": 9,
-        "snow_sum_cm": 2.24,
+        "snow_sum_cm": 2.59,
         "vis_min_km": 0.6,
         "low_cloud_avg": 34,
         "prob": {
@@ -309,7 +309,7 @@
           "tag": "🔴 关闭风险极高",
           "reasons": [
             "白天瞬时阵风 79km/h (9级·极高风险)",
-            "降雪 2.2cm (雪路风险)",
+            "降雪 2.6cm (雪路风险)",
             "低能见度 (0.6km·易起雾)"
           ]
         },
@@ -350,32 +350,33 @@
       },
       {
         "date": "2026-12-28",
-        "weather_code": 71,
-        "temp_min": -25,
-        "temp_max": -22,
-        "wind_max_kmh": 31,
+        "weather_code": 73,
+        "temp_min": -26,
+        "temp_max": -23,
+        "wind_max_kmh": 33,
         "wind_max_lv": 5,
         "gust_max_kmh": 81,
         "gust_max_lv": 9,
         "day_gust_max_kmh": 81,
         "day_gust_max_lv": 9,
-        "snow_sum_cm": 0.21,
+        "snow_sum_cm": 0.63,
         "vis_min_km": 0.2,
-        "low_cloud_avg": 35,
+        "low_cloud_avg": 28,
         "prob": {
-          "west_prob": 30,
-          "north_prob": 40,
+          "west_prob": 12,
+          "north_prob": 22,
           "level": "low",
           "tag": "🔴 关闭风险极高",
           "reasons": [
             "白天瞬时阵风 81km/h (9级·极高风险)",
+            "小雪 0.6cm",
             "低能见度 (0.2km·易起雾)"
           ]
         },
         "slots": [
           {
             "hour": "09:00",
-            "temp": -23,
+            "temp": -25,
             "wind_lv": 4,
             "gust_kmh": 81,
             "gust_lv": 9,
@@ -383,7 +384,7 @@
           },
           {
             "hour": "11:00",
-            "temp": -22,
+            "temp": -24,
             "wind_lv": 4,
             "gust_kmh": 72,
             "gust_lv": 8,
@@ -391,7 +392,7 @@
           },
           {
             "hour": "13:00",
-            "temp": -22,
+            "temp": -23,
             "wind_lv": 4,
             "gust_kmh": 54,
             "gust_lv": 7,
@@ -409,21 +410,21 @@
       },
       {
         "date": "2026-12-29",
-        "weather_code": 71,
-        "temp_min": -27,
+        "weather_code": 45,
+        "temp_min": -26,
         "temp_max": -22,
-        "wind_max_kmh": 27,
-        "wind_max_lv": 4,
+        "wind_max_kmh": 31,
+        "wind_max_lv": 5,
         "gust_max_kmh": 89,
         "gust_max_lv": 9,
         "day_gust_max_kmh": 88,
         "day_gust_max_lv": 9,
-        "snow_sum_cm": 0.07,
+        "snow_sum_cm": 0.0,
         "vis_min_km": 0.2,
-        "low_cloud_avg": 69,
+        "low_cloud_avg": 51,
         "prob": {
-          "west_prob": 30,
-          "north_prob": 40,
+          "west_prob": 22,
+          "north_prob": 32,
           "level": "low",
           "tag": "🔴 关闭风险极高",
           "reasons": [
@@ -435,23 +436,23 @@
           {
             "hour": "09:00",
             "temp": -24,
-            "wind_lv": 4,
+            "wind_lv": 5,
             "gust_kmh": 75,
             "gust_lv": 8,
             "snow_cm": 0.0
           },
           {
             "hour": "11:00",
-            "temp": -22,
-            "wind_lv": 4,
+            "temp": -24,
+            "wind_lv": 5,
             "gust_kmh": 73,
             "gust_lv": 8,
             "snow_cm": 0.0
           },
           {
             "hour": "13:00",
-            "temp": -22,
-            "wind_lv": 4,
+            "temp": -23,
+            "wind_lv": 5,
             "gust_kmh": 83,
             "gust_lv": 9,
             "snow_cm": 0.0
@@ -829,7 +830,7 @@
       "cbs_base": {
         "latitude": 42.2,
         "longitude": 127.5,
-        "generationtime_ms": 1.1266469955444336,
+        "generationtime_ms": 1.4438629150390625,
         "utc_offset_seconds": 28800,
         "timezone": "Asia/Shanghai",
         "timezone_abbreviation": "GMT+8",
@@ -842,10 +843,10 @@
           "weather_code": "wmo code"
         },
         "current": {
-          "time": "2026-12-26T11:15",
+          "time": "2026-12-26T13:00",
           "interval": 900,
-          "temperature_2m": -22.2,
-          "wind_speed_10m": 11.7,
+          "temperature_2m": -20.6,
+          "wind_speed_10m": 12.3,
           "weather_code": 0
         },
         "daily_units": {
@@ -883,8 +884,8 @@
           ],
           "temperature_2m_max": [
             -20.4,
-            -13.6,
-            -11.5,
+            -13.7,
+            -12.4,
             -8.9,
             -4.5,
             -2.1,
@@ -895,9 +896,9 @@
           ],
           "temperature_2m_min": [
             -30.6,
-            -26.5,
-            -20.6,
-            -20.3,
+            -26.4,
+            -22.5,
+            -22.2,
             -17.6,
             -18.3,
             -23.3,
@@ -906,10 +907,10 @@
             -26.9
           ],
           "wind_speed_10m_max": [
-            13.0,
-            17.2,
-            12.9,
-            15.3,
+            12.5,
+            17.4,
+            11.2,
+            14.3,
             14.2,
             16.6,
             21.4,
@@ -934,7 +935,7 @@
       "shenyang": {
         "latitude": 41.862915,
         "longitude": 123.43976,
-        "generationtime_ms": 0.4966259002685547,
+        "generationtime_ms": 0.7963180541992188,
         "utc_offset_seconds": 28800,
         "timezone": "Asia/Shanghai",
         "timezone_abbreviation": "GMT+8",
@@ -948,10 +949,10 @@
           "weather_code": "wmo code"
         },
         "current": {
-          "time": "2026-12-26T11:15",
+          "time": "2026-12-26T13:00",
           "interval": 900,
-          "temperature_2m": -14.2,
-          "wind_speed_10m": 8.8,
+          "temperature_2m": -13.1,
+          "wind_speed_10m": 9.3,
           "weather_code": 0
         },
         "daily_units": {
@@ -1041,6 +1042,13 @@
   },
   "official_notices": [
     {
+      "title": "不止天池！长白山粉雪节解锁冬日冰雪新玩法",
+      "url": "https://mp.weixin.qq.com/s/5RaqzDlPURDJPE4OiI3XYg",
+      "date": "2026-12-25",
+      "source": "长白山发布公众号",
+      "is_wechat": true
+    },
+    {
       "title": "新雪季 新升级 新期待丨第八届长白山粉雪节各项相关工作准备就绪",
       "url": "http://changbaishan.gov.cn/zwgk/zwdt/zbsyw/202612/t20261224_272701.html",
       "date": "2026-12-24",
@@ -1088,13 +1096,6 @@
       "date": "2026-12-21",
       "source": "长白山管委会 · 旅游动态",
       "is_wechat": false
-    },
-    {
-      "title": "长白天下雪 | 12月26日第八届长白山粉雪节即将启幕",
-      "url": "https://mp.weixin.qq.com/s/A7IaLCBiPtD0KPC3zpFcJA",
-      "date": "2026-12-21",
-      "source": "长白山发布公众号",
-      "is_wechat": true
     }
   ],
   "official_channels": {
