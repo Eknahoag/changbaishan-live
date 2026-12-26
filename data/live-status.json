@@ -1,6 +1,6 @@
 {
-  "updated_at_bj": "2026-12-26 10:49",
-  "updated_iso": "2026-12-26T10:49:42.687307+08:00",
+  "updated_at_bj": "2026-12-26 11:18",
+  "updated_iso": "2026-12-26T11:18:39.359338+08:00",
   "nmc_alerts": [
     {
       "station_key": "donggang",
@@ -18,11 +18,11 @@
       "key": "donggang",
       "label": "东岗站（长白山西景区/松江河）",
       "role": "西坡核心气象站",
-      "publish_time": "2026-12-26 10:15",
-      "temp": "-22.0",
+      "publish_time": "2026-12-26 10:45",
+      "temp": "-21.3",
       "weather": "",
       "wind_dir": "西南风",
-      "wind_power": "3级",
+      "wind_power": "微风",
       "days": [
         {
           "date": "2026-12-26",
@@ -86,8 +86,8 @@
       "key": "erdao",
       "label": "二道站（长白山北景区/二道白河）",
       "role": "北坡核心气象站",
-      "publish_time": "2026-12-26 10:15",
-      "temp": "-20.4",
+      "publish_time": "2026-12-26 10:45",
+      "temp": "-20.1",
       "weather": "",
       "wind_dir": "西南风",
       "wind_power": "3级",
@@ -154,11 +154,11 @@
       "key": "shenyang",
       "label": "沈阳站（沈阳市区）",
       "role": "返程与滑雪参考",
-      "publish_time": "2026-12-26 10:15",
-      "temp": "-14.2",
+      "publish_time": "2026-12-26 10:45",
+      "temp": "-13.6",
       "weather": "",
       "wind_dir": "西南风",
-      "wind_power": "微风",
+      "wind_power": "3级",
       "days": [
         {
           "date": "2026-12-26",
@@ -829,7 +829,7 @@
       "cbs_base": {
         "latitude": 42.2,
         "longitude": 127.5,
-        "generationtime_ms": 0.7035732269287109,
+        "generationtime_ms": 1.1266469955444336,
         "utc_offset_seconds": 28800,
         "timezone": "Asia/Shanghai",
         "timezone_abbreviation": "GMT+8",
@@ -842,10 +842,10 @@
           "weather_code": "wmo code"
         },
         "current": {
-          "time": "2026-12-26T10:45",
+          "time": "2026-12-26T11:15",
           "interval": 900,
-          "temperature_2m": -22.9,
-          "wind_speed_10m": 11.4,
+          "temperature_2m": -22.2,
+          "wind_speed_10m": 11.7,
           "weather_code": 0
         },
         "daily_units": {
@@ -934,7 +934,7 @@
       "shenyang": {
         "latitude": 41.862915,
         "longitude": 123.43976,
-        "generationtime_ms": 0.18036365509033203,
+        "generationtime_ms": 0.4966259002685547,
         "utc_offset_seconds": 28800,
         "timezone": "Asia/Shanghai",
         "timezone_abbreviation": "GMT+8",
@@ -948,10 +948,10 @@
           "weather_code": "wmo code"
         },
         "current": {
-          "time": "2026-12-26T10:45",
+          "time": "2026-12-26T11:15",
           "interval": 900,
-          "temperature_2m": -14.7,
-          "wind_speed_10m": 8.6,
+          "temperature_2m": -14.2,
+          "wind_speed_10m": 8.8,
           "weather_code": 0
         },
         "daily_units": {
