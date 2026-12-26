@@ -3048,6 +3048,71 @@
       flex-wrap: wrap;
       gap: 6px;
     }
+
+    /* ============ SHENYANG TICKET QUICK BAR & PILLS ============ */
+    .sy-ticket-bar {
+      padding: 10px 22px;
+      background: #FFFBF7;
+      border-bottom: 1px solid var(--border-soft);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      font-size: 12.5px;
+    }
+
+    .sy-ticket-group {
+      display: inline-flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .ticket-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 750;
+      padding: 5px 11px;
+      border-radius: 999px;
+      border: 1px solid #A7F3D0;
+      background: #ECFDF5;
+      color: #065F46;
+      transition: transform 0.12s ease, background 0.14s ease;
+      white-space: nowrap;
+    }
+
+    .ticket-pill:hover {
+      background: #D1FAE5;
+      transform: translateY(-1px);
+    }
+
+    .ticket-pill.ctrip {
+      border-color: var(--ice-border);
+      background: var(--ice-soft);
+      color: var(--ice-dark);
+    }
+
+    .ticket-pill.ctrip:hover {
+      background: #DBEAFE;
+    }
+
+    .amap-btn.ticket {
+      background: #07C160;
+    }
+
+    .amap-btn.ticket:hover {
+      background: #059669;
+    }
+
+    @media (max-width: 600px) {
+      .sy-ticket-bar {
+        padding-left: 14px;
+        padding-right: 14px;
+      }
+    }
   </style>
 </head>
 <body>
@@ -3336,9 +3401,9 @@
         </div>
 
         <div class="alert-card pine">
-          <div class="alert-title">🏛️ 沈阳故宫 / 大帅府 15:45 就止检！</div>
+          <div class="alert-title">🏛️ 沈阳故宫 / 张学良旧居 15:45 就止检！</div>
           <div class="alert-body">
-            冬季沈阳故宫（¥50）<strong>15:45 停入（16:30 闭馆）</strong>、大帅府（¥50）<strong>16:00 停入</strong>。1.02 若上午去滑雪，下午极易赶不上故宫！强推<strong>“白天逛故宫+帅府+鸡架 → 17:00 滑夜场（人少便宜）”</strong>。
+            冬季沈阳故宫（¥50，<strong>提前 5 天放票</strong>）<strong>15:45 停入（16:30 闭馆）</strong>、张学良旧居（¥48 通票）<strong>16:00 停入</strong>。1.02 若上午去滑雪，下午极易赶不上故宫！强推<strong>“白天逛故宫+帅府+鸡架 → 17:00 滑夜场（人少便宜）”</strong>。
           </div>
         </div>
 
@@ -4085,6 +4150,18 @@
           <button class="scenario-btn" data-target="d4-stay">留守线：1.02 再战长白山天池后回沈阳</button>
         </div>
 
+        <div class="sy-ticket-bar">
+          <span style="font-weight:800; color:var(--ink);">🎟️ 购票直达：</span>
+          <span class="sy-ticket-group">
+            <a class="ticket-pill" href="https://m.ly.com/scenery_1/detail/?sceneryId=969" target="_blank" rel="noopener noreferrer">🏯 沈阳故宫 · 同程官方合作 ↗</a>
+            <a class="ticket-pill ctrip" href="https://m.ctrip.com/webapp/you/sight/shenyang155/9216.html" target="_blank" rel="noopener noreferrer">携程 ↗</a>
+          </span>
+          <span class="sy-ticket-group">
+            <a class="ticket-pill" href="https://m.ly.com/scenery_1/detail/?sceneryId=1005" target="_blank" rel="noopener noreferrer">🏛️ 张学良旧居 · 同程 ↗</a>
+            <a class="ticket-pill ctrip" href="https://m.ctrip.com/webapp/you/sight/shenyang155/9227.html" target="_blank" rel="noopener noreferrer">携程 ↗</a>
+          </span>
+        </div>
+
         <!-- Day 4 Sched A -->
         <div class="scenario-panel active" id="d4-schedA">
           <div class="scenario-banner pine">
@@ -4096,8 +4173,8 @@
               <div class="tl-time">09:30 – 11:30</div>
               <div class="tl-axis"><div class="tl-dot sunset"></div><div class="tl-line"></div></div>
               <div class="tl-content">
-                <div class="tl-title">沈阳故宫（提前 7 天预约！） <span class="badge badge-danger">12.26 开抢 1.02 票</span></div>
-                <div class="tl-desc">美仑酒店打车 15 分钟即达。重点看<strong>大政殿、十王亭、凤凰楼、清宁宫</strong>，红墙金瓦配冬日晴雪拍情侣照绝美！</div>
+                <div class="tl-title">沈阳故宫（提前 5 天放票） <span class="badge badge-danger">12.28 放 1.02 票</span></div>
+                <div class="tl-desc">美仑酒店打车 15 分钟即达。重点看<strong>大政殿、十王亭、凤凰楼、清宁宫</strong>，红墙金瓦配冬日晴雪极出片。点上方绿色按钮可直达同程官方合作页购票（刷身份证直入）。</div>
               </div>
             </div>
             <div class="tl-item">
@@ -4112,8 +4189,8 @@
               <div class="tl-time">13:15 – 14:45</div>
               <div class="tl-axis"><div class="tl-dot"></div><div class="tl-line"></div></div>
               <div class="tl-content">
-                <div class="tl-title">张学良旧居（大帅府）+ 赵一荻故居 + 小南天主教堂</div>
-                <div class="tl-desc">距故宫步行 10 分钟，参观大青楼、小青楼、老虎厅；出门顺路去网红哥特式<strong>小南天主教堂</strong>外景拍几张大片。</div>
+                <div class="tl-title">张学良旧居（大帅府）+ 赵一荻故居 + 小南天主教堂 <span class="badge badge-gold">通票 ¥48</span></div>
+                <div class="tl-desc">距故宫步行 10 分钟，通票含大青楼、小青楼、老虎厅、赵一荻故居与沈阳金融博物馆；出门顺路去网红哥特式<strong>小南天主教堂</strong>外景拍几张大片。</div>
               </div>
             </div>
             <div class="tl-item">
@@ -4475,7 +4552,7 @@
           <div class="progress-bar"><div class="progress-fill" id="todoBar"></div></div>
           <div id="todoList">
             <label class="check-item"><input type="checkbox" data-key="t1"/><div class="check-text"><strong>✅ 往返高铁已购（12.30 G139 + 1.02 T8158）→ 视情况改签 1.01</strong><span class="check-sub">去程 03车 07B/08A，回程 06车 14C/15A（均 ¥205/人）；若 1.02 不留长白山，记得将 1.02 T8158 改签到 1.01 回沈阳</span></div></label>
-            <label class="check-item"><input type="checkbox" data-key="t2"/><div class="check-text"><strong>12.26 预约 1.02 沈阳故宫（¥50）&amp; 大帅府（¥50）门票</strong><span class="check-sub">提前 7 天开放元旦假期预约，官方公众号先锁票（未核销可退）</span></div></label>
+            <label class="check-item"><input type="checkbox" data-key="t2"/><div class="check-text"><strong>12.28 预约 1.02 沈阳故宫（¥50，提前5天）&amp; 张学良旧居（¥48）</strong><span class="check-sub">沈阳故宫可提前 5 天订票（12.28 放 1.02 票）：<a href="https://m.ly.com/scenery_1/detail/?sceneryId=969" target="_blank" rel="noopener noreferrer" style="color:var(--pine);font-weight:700;">沈阳故宫同程购票 ↗</a> ｜ <a href="https://m.ly.com/scenery_1/detail/?sceneryId=1005" target="_blank" rel="noopener noreferrer" style="color:var(--pine);font-weight:700;">张学良旧居购票 ↗</a></span></div></label>
             <label class="check-item"><input type="checkbox" data-key="t3"/><div class="check-text"><strong>核实 1.01 白溪检票接驳大巴 + 摩托票晚进规则</strong><span class="check-sub">① 确认池西→白溪官方约 ¥10 大巴发车时刻（或直接打车）；② 拨 400-000-6789 核实 11:30 摩托能否晚进追落日</span></div></label>
             <label class="check-item"><input type="checkbox" data-key="t4"/><div class="check-text"><strong>（可选）12.26 18:00 抢 1.02 长白山保底票</strong><span class="check-sub">官方小程序放 1.02 票，可考虑抢北坡或西坡作保险（先看清退票规则）</span></div></label>
             <label class="check-item"><input type="checkbox" data-key="t5"/><div class="check-text"><strong>盯紧两家酒店免费取消截止时间 + 贵即赔降价提醒</strong><span class="check-sub">1.01 重叠房：星程 ¥484.05 vs 美仑 ¥413.67，定好闹钟别忘退多余那一晚；顺便问星程有无接站</span></div></label>
@@ -4786,9 +4863,13 @@
         name: '沈阳故宫博物院',
         sub: '沈河区沈阳路 171 号 · 距美仑打车 15 分钟',
         stat1Label: '冬季开放 / 止检', stat1Val: '09:00–16:30 (15:45止检)',
-        stat2Label: '门票预约', stat2Val: '约 ¥50 · 提前7天预约',
-        tips: '⚠️ 12月26日即开放 1月2日门票预约，元旦热门记得早约！周六正常开放（周一闭馆），必看大政殿、十王亭、凤凰楼，红墙配雪景极出片。',
-        amapQuery: '沈阳故宫博物院'
+        stat2Label: '门票预约', stat2Val: '¥50 · 提前5天(12.28放1.02票)',
+        tips: '官方指定同程 OTA 可提前 5 天订票（12.28 放 1.02 票，未满额支持当日随买随用），现场不设常规售票窗。必看大政殿、十王亭、凤凰楼，刷身份证直入。',
+        amapQuery: '沈阳故宫博物院',
+        ticketUrl: 'https://m.ly.com/scenery_1/detail/?sceneryId=969',
+        ticketLabel: '🎟️ 同程购票(官方合作) ↗',
+        ticketAltUrl: 'https://m.ctrip.com/webapp/you/sight/shenyang155/9216.html',
+        ticketAltLabel: '携程购票 ↗'
       },
       sy_shuaifu: {
         lat: 41.7924, lng: 123.4596, dir: 'bottom', focusZoom: 14,
@@ -4796,10 +4877,14 @@
         badge: '民国建筑 + 老城烟火', badgeClass: 'badge-gold',
         name: '张学良旧居（大帅府）· 中街 · 小南教堂',
         sub: '紧邻沈阳故宫，步行串联最轻松',
-        stat1Label: '大帅府止检 / 票价', stat1Val: '16:00止检 · ¥50/人',
+        stat1Label: '大帅府止检 / 票价', stat1Val: '16:00止检 · 通票 ¥48/人',
         stat2Label: '周边必吃', stat2Val: '老四季鸡架 / 中街大果',
-        tips: '出故宫逛中街吃老四季鸡汤抻面+煮/熏鸡架，下午逛大帅府+赵一荻故居（通票 ¥50），顺路去附近网红哥特式小南天主教堂拍外景大片。',
-        amapQuery: '张学良旧居陈列馆'
+        tips: '出故宫逛中街吃老四季鸡汤抻面+煮/熏鸡架，下午逛张学良旧居+赵一荻故居+沈阳金融博物馆（通票 ¥48），顺路去附近哥特式小南天主教堂拍外景。',
+        amapQuery: '张学良旧居陈列馆',
+        ticketUrl: 'https://m.ly.com/scenery_1/detail/?sceneryId=1005',
+        ticketLabel: '🎟️ 同程购票 ↗',
+        ticketAltUrl: 'https://m.ctrip.com/webapp/you/sight/shenyang155/9227.html',
+        ticketAltLabel: '携程购票 ↗'
       },
       sy_xita: {
         lat: 41.8085, lng: 123.4145, dir: 'left', focusZoom: 14,
@@ -4878,6 +4963,8 @@
           <div class="detail-tips">${place.tips}</div>
         </div>
         <div class="detail-actions">
+          ${place.ticketUrl ? `<a class="amap-btn ticket" href="${place.ticketUrl}" target="_blank" rel="noopener noreferrer">${place.ticketLabel || '🎟️ 直达购票 ↗'}</a>` : ''}
+          ${place.ticketAltUrl ? `<a class="amap-btn" href="${place.ticketAltUrl}" target="_blank" rel="noopener noreferrer">${place.ticketAltLabel || '携程购票 ↗'}</a>` : ''}
           <a class="amap-btn" href="${amapUrl}" target="_blank" rel="noopener noreferrer">
             📍 高德地图导航
           </a>
@@ -5372,7 +5459,8 @@
       const toTs = (iso) => new Date(iso).getTime();
 
       const preTripAlerts = [
-        { ts: toTs('2026-12-26T18:00:00+08:00'), text: '12.26 预约 1.02 沈阳故宫/大帅府门票 & 18:00 长白山 1.02 放票', jump: '#checklist', jumpLabel: '对待办清单 ↓' },
+        { ts: toTs('2026-12-26T18:00:00+08:00'), text: '12.26 18:00 可关注长白山 1.02 保底放票', jump: '#checklist', jumpLabel: '对待办清单 ↓' },
+        { ts: toTs('2026-12-28T09:00:00+08:00'), text: '12.28 沈阳故宫放 1.02 票（提前 5 天），顺手约张学良旧居', jump: '#day4', jumpLabel: '去购票 ↓' },
         { ts: toTs('2026-12-29T20:00:00+08:00'), text: '12.29 晚设好酒店取消闹钟、核对 12.30 G139 车次 & 查天池天气', jump: '#decision', jumpLabel: '看决策树 ↓' },
         { ts: toTs('2026-12-30T10:00:00+08:00'), text: '12.30 10:00 · ghk 武汉起飞，正式开启跨年之旅！', jump: '#day1', jumpLabel: '看 Day 1 ↓' }
       ];
@@ -6058,8 +6146,8 @@
           { t: '19:08', txt: '不留守则将 1.02 T8158 改签至 1.01 晚（19:08→20:57）回沈阳北；留守则保留原 1.02 票（06车 14C/15A）' }
         ],
         4: [
-          { t: '09:30', txt: '沈阳故宫（冬季 15:45 止检！提前 7 天预约 ¥50）' },
-          { t: '12:00', txt: '中街吃老四季鸡架抻面 + 逛大帅府（16:00 止检）& 小南教堂' },
+          { t: '09:30', txt: '沈阳故宫（冬季 15:45 止检！提前 5 天约票 ¥50，12.28 放 1.02 票）' },
+          { t: '12:00', txt: '中街吃老四季鸡架抻面 + 逛张学良旧居（¥48 通票 · 16:00 止检）& 小南教堂' },
           { t: '16:00', txt: '打车赴怪坡 / 东北亚滑雪场 → 17:00 夜场滑雪 + 1v2 正规教练' },
           { t: '20:45', txt: '西塔街庆功吃泥炉烤肉（提前大众点评在线取号！）' }
         ],
