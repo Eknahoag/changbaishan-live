@@ -2572,7 +2572,7 @@
       background: #FFFFFF;
     }
 
-    .wx-qr-meta strong {
+    .wx-qr-meta > strong {
       display: block;
       font-size: 13.5px;
       color: var(--ink);
@@ -2970,6 +2970,84 @@
       font-size: 11px;
       color: var(--ink);
     }
+
+    .slot-matrix {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .slot-row {
+      background: var(--surface-soft);
+      border: 1px solid var(--border-soft);
+      border-radius: 12px;
+      padding: 9px 11px;
+    }
+
+    .slot-row-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    .slot-cells {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 5px;
+    }
+
+    .slot-cell {
+      background: #FFFFFF;
+      border: 1px solid var(--border-soft);
+      border-radius: 8px;
+      padding: 5px 4px;
+      text-align: center;
+      font-size: 10.5px;
+      color: var(--ink-secondary);
+    }
+
+    .slot-cell.ok { background: #ECFDF5; border-color: #A7F3D0; }
+    .slot-cell.warn { background: #FFFBEB; border-color: #FDE68A; }
+    .slot-cell.bad { background: #FEF2F2; border-color: #FECACA; }
+
+    .slot-cell strong {
+      display: block;
+      font-size: 11px;
+      color: var(--ink);
+    }
+
+    .wx-mini-guide {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 8px;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 11px 13px;
+    }
+
+    .wx-mini-guide strong {
+      font-size: 13.5px;
+      color: var(--ink);
+    }
+
+    .wx-mini-guide p {
+      font-size: 12px;
+      color: var(--ink-muted);
+      line-height: 1.45;
+    }
+
+    .wx-copy-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
   </style>
 </head>
 <body>
@@ -2998,7 +3076,7 @@
       </div>
       <h1 class="hero-title">ghk &amp; cxy 奔赴雪国：长白山 &amp; 沈阳跨年全案</h1>
       <p class="hero-subtitle">
-        每小时 &amp; 07:00 自动追更<strong>中央气象台预警</strong>、<strong>天池 2,189m 未来 3–5 天高空阵风/降雪开放概率预测</strong>与<strong>长白山官方动态</strong>，支持<strong>一键直达「长白山」景区公众号</strong>。<br />
+        每小时 &amp; 07:00 自动追更<strong>中央气象台预警</strong>与<strong>天池 2,189m 未来 3–5 天高空阵风/降雪开放概率预测</strong>，内置<strong>「长白山」景区公众号 &amp; 小程序零空白页快捷入口</strong>。<br />
         同时完整保留高德真实底图、苹果/高德一键导航、多预案切换与行前可勾选清单（原静态保底站独立保留不受影响）。
       </p>
 
@@ -3106,14 +3184,14 @@
     <section id="live-center">
       <div class="section-header">
         <div>
-          <div class="section-kicker">AUTO-UPDATED RADAR · OFFICIAL WECHAT JUMP</div>
-          <h2 class="section-title">长白山最新官方通知 · 未来 3–5 天天池开放预测 &amp; 公众号直达</h2>
+          <div class="section-kicker">AUTO-UPDATED RADAR · OFFICIAL WECHAT ACCESS</div>
+          <h2 class="section-title">天池未来 3–5 天开放预测 · 中央气象台预警 &amp; 景区公众号入口</h2>
         </div>
-        <div class="section-desc">后台每小时（及清晨 06:30–08:35 高频）自动拉取中央气象台、天池 2,189m 阵风降雪模型与管委会官方动态</div>
+        <div class="section-desc">后台每小时（及清晨 06:30–08:35 高频）自动拉取中央气象台预警与天池 2,189m 阵风/降雪/能见度模型</div>
       </div>
 
       <div class="live-center-shell tabular">
-        <!-- Direct Official WeChat Jump Bar -->
+        <!-- Direct Official WeChat Access Bar (Zero blank page) -->
         <div class="live-status-bar">
           <div class="live-bar-top">
             <div class="live-pulse-tag">
@@ -3127,38 +3205,40 @@
           </div>
 
           <div class="wx-jump-row">
-            <a class="wx-btn primary" href="https://weixin.qq.com/r/njqCmlvEHQZirR-592_M" target="_blank" rel="noopener noreferrer">
-              💬 直达「长白山」景区官方公众号（查07:00开放公告）
-            </a>
-            <a class="wx-btn secondary" href="https://weixin.qq.com/r/KHXu9jHE5GybrXWV9yA6" target="_blank" rel="noopener noreferrer">
-              📢 直达「长白山发布」公众号
-            </a>
-            <button class="wx-btn secondary" id="toggleQrBtn" type="button">
-              📱 展开官方二维码（微信长按直进）
+            <button class="wx-btn primary" id="openScenicWechatBtn" type="button">
+              💬 查「长白山」景区公众号（07:00 开放公告）
             </button>
-            <button class="wx-btn ghost" id="copyWechatBtn" type="button">📋 复制「长白山」搜小程序</button>
+            <button class="wx-btn secondary" id="copyMiniProgBtn" type="button">
+              🎟️ 复制「长白山景区官方平台」查小程序
+            </button>
+            <button class="wx-btn secondary" id="toggleQrBtn" type="button">
+              📱 展开公众号二维码
+            </button>
             <a class="wx-btn ghost" href="tel:4000006789">📞 热线 400-000-6789</a>
             <button class="wx-btn ghost" id="refreshLiveBtn" type="button">🔄 刷新主峰实时数据</button>
           </div>
 
-          <!-- Official QR Drawer -->
+          <!-- Official QR & Copy Drawer -->
           <div class="wx-qr-drawer" id="wechatQrDrawer">
-            <div style="font-size:12.5px; color:var(--ink-secondary);">
-              <strong>💡 手机微信打开本页时：</strong>点上方绿色按钮，或直接<strong>长按下方官方二维码 1 秒</strong>即可秒进公众号看最新 07:00 推文！也可先点进<a href="https://mp.weixin.qq.com/s/mbj2K9y_p6Z2kiUjLml0yg" target="_blank" rel="noopener noreferrer" style="color:var(--ice); font-weight:750;">「长白山发布」官方推文</a>再点顶部蓝色号名进主页。
+            <div style="font-size:12.5px; color:var(--ink-secondary); line-height:1.5;">
+              <strong>💡 微信里 2 秒进景区公众号查 07:00 公告（不会跳空白页）：</strong>微信生态不支持网页直接拉取或外部直跳公众号主页，请直接<strong>长按左侧二维码 → 点底部「查看新账号」</strong>即达最新「长白山」公众号，或一键复制号名在微信顶部搜索直达！
             </div>
             <div class="wx-qr-grid">
               <div class="wx-qr-card">
                 <img src="./assets/cbs_ticket_qr.jpg" alt="长白山景区官方微信公众号二维码" loading="lazy" />
                 <div class="wx-qr-meta">
-                  <strong>🏔️ 「长白山」官方公众号</strong>
-                  <p>官方唯一 07:00 天池/主峰开关公告与门票实名预约号（源自长白山管委会官网）。</p>
+                  <strong>🏔️ 「长白山」官方公众号（全域旅游服务平台）</strong>
+                  <p>微信长按识别后，点页面底部<strong>「查看新账号」</strong>即直达当前「长白山」公众号查看每日 07:00 天池开关公告！（已关注后建议点右上角设为<strong>星标</strong>，07:00 自动弹窗）</p>
                 </div>
               </div>
-              <div class="wx-qr-card">
-                <img src="./assets/cbs_fabu_qr.jpg" alt="长白山发布官方微信公众号二维码" loading="lazy" />
-                <div class="wx-qr-meta">
-                  <strong>📢 「长白山发布」官方号</strong>
-                  <p>管委会权威发布：景区运力接驳调整、暴雪预警提示、粉雪节与交通最新动态。</p>
+              <div class="wx-mini-guide">
+                <div>
+                  <strong>🎟️ 官方查开放 &amp; 抢退票最快两步</strong>
+                  <p style="margin-top:4px;">① 公众号看每日 07:00 <strong>天池开关与摩托运营公告</strong>；<br/>② 官方小程序<strong>「长白山景区官方平台」</strong>实时看西坡/北坡余票、检票口与退票。</p>
+                </div>
+                <div class="wx-copy-row">
+                  <button class="mini-action-btn" id="copyWechatBtn" type="button">📋 复制「长白山」</button>
+                  <button class="mini-action-btn" id="copyMiniProgBtn2" type="button">📋 复制「长白山景区官方平台」</button>
                 </div>
               </div>
             </div>
@@ -3168,7 +3248,7 @@
         <!-- Block 1: NMC Official Alerts -->
         <div id="nmcAlertsBox">
           <div class="nmc-alert-banner">
-            <div class="nmc-alert-head"><span>⏳ 正在加载中国中央气象台东岗（西坡）/ 二道（北坡）/ 沈阳官方预警…</span></div>
+            <div class="nmc-alert-head"><span>⏳ 正在加载中国中央气象台东岗（西坡）/ 二道（北坡）/ 周边站点官方预警…</span></div>
           </div>
         </div>
 
@@ -3196,16 +3276,16 @@
           </div>
         </div>
 
-        <!-- Block 3: Official Gov Notices & NMC Live Stations -->
+        <!-- Block 3: Hourly Summit Windows & NMC Live Stations -->
         <div class="official-feed-grid">
           <div class="feed-card">
             <div class="feed-card-head">
-              <h3>🏛️ 长白山管委会最新官方动态（自动追更）</h3>
-              <a href="http://changbaishan.gov.cn/zbsly/lydt/" target="_blank" rel="noopener noreferrer" style="font-size:12px; color:var(--ice); font-weight:700; text-decoration:none;">官网原页 ↗</a>
+              <h3>⏱️ 主峰逐时段风雪窗口（含 15:00 落日飞车）</h3>
+              <span style="font-size:11.5px; color:var(--ink-muted);">阵风 / 降雪 / 能见度</span>
             </div>
-            <ul class="notice-list" id="officialNoticesList">
-              <li class="notice-item"><span class="notice-meta">正在读取长白山管委会最新动态…</span></li>
-            </ul>
+            <div class="slot-matrix" id="summitSlotMatrix">
+              <div class="slot-row"><div class="notice-meta">正在读取主峰白天逐时段风雪窗口…</div></div>
+            </div>
           </div>
 
           <div class="feed-card">
@@ -4566,9 +4646,9 @@
         </div>
 
         <div>
-          <div style="font-size:12px; font-weight:800; color:var(--ink-muted); margin-bottom:6px;">📞 公众号直达 &amp; 应急一键拨号</div>
+          <div style="font-size:12px; font-weight:800; color:var(--ink-muted); margin-bottom:6px;">📞 公众号查公告 &amp; 应急一键拨号</div>
           <div class="pocket-tel-grid">
-            <a class="pocket-tel-btn" href="https://weixin.qq.com/r/njqCmlvEHQZirR-592_M" target="_blank" rel="noopener noreferrer" style="background:#ECFDF5; border-color:#A7F3D0; color:#047857;">💬 「长白山」官方公众号</a>
+            <button class="pocket-tel-btn" id="pocketWechatBtn" type="button" style="background:#ECFDF5; border-color:#A7F3D0; color:#047857; cursor:pointer; font-family:inherit;">💬 查「长白山」公众号</button>
             <a class="pocket-tel-btn" href="tel:4000006789">🏔️ 景区 400-000-6789</a>
             <a class="pocket-tel-btn" href="tel:12306">🚄 铁路客服 12306</a>
             <a class="pocket-tel-btn" href="tel:4008121121">🏨 华住会 4008-121-121</a>
@@ -5551,11 +5631,14 @@
       const alertsBox = document.getElementById('nmcAlertsBox');
       const radarGrid = document.getElementById('tianchiRadarGrid');
       const insightBanner = document.getElementById('radarInsightBanner');
-      const noticesList = document.getElementById('officialNoticesList');
+      const slotMatrix = document.getElementById('summitSlotMatrix');
       const stationsList = document.getElementById('nmcStationsList');
       const modeTabs = document.getElementById('radarModeTabs');
       const refreshBtn = document.getElementById('refreshLiveBtn');
+      const openScenicWechatBtn = document.getElementById('openScenicWechatBtn');
       const copyWechatBtn = document.getElementById('copyWechatBtn');
+      const copyMiniProgBtn = document.getElementById('copyMiniProgBtn');
+      const copyMiniProgBtn2 = document.getElementById('copyMiniProgBtn2');
       const toggleQrBtn = document.getElementById('toggleQrBtn');
       const qrDrawer = document.getElementById('wechatQrDrawer');
 
@@ -5742,24 +5825,39 @@
           insightBanner.innerHTML = `💡 <strong>当前行程窗口研判：</strong>3 个天池候选日中，目前气象窗口最佳的是 <strong>${best.label}（西坡预估 ${best.p}% / 北坡 ${best.np}%）</strong>。${extraWarn}`;
           insightBanner.style.display = 'block';
         }
+        renderSlotMatrix(selected);
       }
 
-      function renderNotices(notices) {
-        if (!noticesList) return;
-        if (!notices || !notices.length) {
-          noticesList.innerHTML = `<li class="notice-item"><span class="notice-meta">暂未拉取到管委会动态，请点右上角查看官网原页或点上方直达公众号。</span></li>`;
+      function renderSlotMatrix(selectedDays) {
+        if (!slotMatrix) return;
+        if (!selectedDays || !selectedDays.length) {
+          slotMatrix.innerHTML = `<div class="slot-row"><div class="notice-meta">暂无主峰逐时段数据。</div></div>`;
           return;
         }
-        noticesList.innerHTML = notices.slice(0, 6).map(n => `
-          <li class="notice-item">
-            <a class="notice-link" href="${esc(n.url)}" target="_blank" rel="noopener noreferrer">${esc(n.title)}</a>
-            <div class="notice-meta">
-              <span class="badge ${n.is_wechat ? 'badge-pine' : 'badge-ice'}">${n.is_wechat ? '💬 微信官方推文' : '🏛️ 管委会官网'}</span>
-              ${n.date ? `<span>📅 ${esc(n.date)}</span>` : ''}
-              <span>${esc(n.source)}</span>
+        slotMatrix.innerHTML = selectedDays.map(d => {
+          const tag = DAY_TAG_MAP[d.date] || '';
+          const cells = (d.slots || []).map(s => {
+            const cls = (s.gust_kmh >= 62 || s.snow_cm >= 0.4) ? 'bad' : ((s.gust_kmh >= 50 || s.snow_cm > 0.1) ? 'warn' : 'ok');
+            const snowTxt = s.snow_cm > 0 ? `❄️${s.snow_cm}cm` : '无雪';
+            const visTxt = typeof s.vis_km === 'number' ? ` · ${s.vis_km}km` : '';
+            return `
+              <div class="slot-cell ${cls}">
+                <div>${s.hour}${s.hour === '15:00' ? ' 🌅' : ''}</div>
+                <strong>${s.gust_lv}级风 ${s.temp}℃</strong>
+                <div>${snowTxt}${visTxt}</div>
+              </div>
+            `;
+          }).join('');
+          return `
+            <div class="slot-row">
+              <div class="slot-row-head">
+                <span>${wmoIcon(d.weather_code)} ${fmtMMdd(d.date)} <span style="font-weight:600; color:var(--ink-muted); font-size:11.5px;">${esc(tag)}</span></span>
+                <span style="font-size:11.5px; color:${probColor(d.prob.west_prob)};">西坡 ${d.prob.west_prob}%</span>
+              </div>
+              <div class="slot-cells">${cells}</div>
             </div>
-          </li>
-        `).join('');
+          `;
+        }).join('');
       }
 
       function renderStations(stations) {
@@ -5807,7 +5905,6 @@
           if (updatedEl) updatedEl.textContent = livePayload.updated_at_bj || '刚刚';
           renderAlerts(livePayload.nmc_alerts || []);
           renderRadar(livePayload.tianchi || {});
-          renderNotices(livePayload.official_notices || []);
           renderStations(livePayload.nmc_stations || []);
         } catch (err) {
           if (updatedEl) updatedEl.textContent = '切换前端直连中…';
@@ -5860,7 +5957,8 @@
                 temp: Math.round(h.temperature_2m[idx] || 0),
                 gust_kmh: Math.round(g),
                 gust_lv: kmhToBeaufort(g),
-                snow_cm: Math.round((h.snowfall[idx] || 0) * 100) / 100
+                snow_cm: Math.round((h.snowfall[idx] || 0) * 100) / 100,
+                vis_km: Math.round(((h.visibility && h.visibility[idx]) || 10000) / 100) / 10
               };
             }).filter(Boolean);
             return {
@@ -5911,17 +6009,46 @@
         });
       }
 
+      function setQrDrawer(open) {
+        if (!qrDrawer) return;
+        qrDrawer.classList.toggle('open', open);
+        if (toggleQrBtn) toggleQrBtn.textContent = open ? '🔼 收起公众号二维码' : '📱 展开公众号二维码';
+      }
+
       if (toggleQrBtn && qrDrawer) {
-        toggleQrBtn.addEventListener('click', () => {
-          const isOpen = qrDrawer.classList.toggle('open');
-          toggleQrBtn.textContent = isOpen ? '🔼 收起官方公众号二维码' : '📱 展开官方二维码（微信长按直进）';
+        toggleQrBtn.addEventListener('click', () => setQrDrawer(!qrDrawer.classList.contains('open')));
+      }
+
+      if (openScenicWechatBtn) {
+        openScenicWechatBtn.addEventListener('click', () => {
+          setQrDrawer(true);
+          copyText('长白山', '📋 已复制「长白山」并展开二维码！微信长按识别点「查看新账号」或直接粘贴搜索');
         });
       }
 
       if (refreshBtn) refreshBtn.addEventListener('click', () => refreshOpenMeteoLive(true));
       if (copyWechatBtn) {
         copyWechatBtn.addEventListener('click', () => {
-          copyText('长白山', '📋 已复制「长白山」，去微信搜公众号或小程序查 07:00 公告！');
+          copyText('长白山', '📋 已复制「长白山」，去微信搜公众号查 07:00 天池公告！');
+        });
+      }
+      [copyMiniProgBtn, copyMiniProgBtn2].forEach(b => {
+        if (b) {
+          b.addEventListener('click', () => {
+            copyText('长白山景区官方平台', '🎟️ 已复制「长白山景区官方平台」，去微信搜官方小程序查实时开放与余票！');
+          });
+        }
+      });
+
+      const pocketWechatBtn = document.getElementById('pocketWechatBtn');
+      if (pocketWechatBtn) {
+        pocketWechatBtn.addEventListener('click', () => {
+          const pb = document.getElementById('pocketBackdrop');
+          if (pb) { pb.classList.remove('open'); document.body.style.overflow = ''; }
+          setQrDrawer(true);
+          const sec = document.getElementById('live-center');
+          if (sec) sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          copyText('长白山', '📋 已复制「长白山」并定位到官方公众号二维码！');
         });
       }
 
