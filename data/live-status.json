@@ -1,36 +1,20 @@
 {
-  "updated_at_bj": "2026-12-28 04:38",
-  "updated_iso": "2026-12-28T04:38:01.713945+08:00",
+  "updated_at_bj": "2026-12-28 08:59",
+  "updated_iso": "2026-12-28T08:59:49.759921+08:00",
   "nmc_alerts": [],
   "nmc_stations": [
     {
       "key": "donggang",
       "label": "东岗站（长白山西景区/松江河）",
       "role": "西坡核心气象站",
-      "publish_time": "2026-12-28 04:05",
-      "temp": "-12.6",
-      "weather": "",
+      "publish_time": "2026-12-28 08:25",
+      "temp": "-12.9",
+      "weather": "小雪",
       "wind_dir": "西南风",
       "wind_power": "3级",
       "days": [
         {
-          "date": "2026-12-27",
-          "day_weather": "",
-          "day_temp": "",
-          "day_wind": "",
-          "night_weather": "小雪",
-          "night_temp": "-19"
-        },
-        {
           "date": "2026-12-28",
-          "day_weather": "多云",
-          "day_temp": "-10",
-          "day_wind": "微风",
-          "night_weather": "阴",
-          "night_temp": "-18"
-        },
-        {
-          "date": "2026-12-29",
           "day_weather": "多云",
           "day_temp": "-9",
           "day_wind": "微风",
@@ -38,36 +22,52 @@
           "night_temp": "-18"
         },
         {
+          "date": "2026-12-29",
+          "day_weather": "多云",
+          "day_temp": "-10",
+          "day_wind": "微风",
+          "night_weather": "阴",
+          "night_temp": "-18"
+        },
+        {
           "date": "2026-12-30",
           "day_weather": "阴",
-          "day_temp": "-4",
+          "day_temp": "-3",
           "day_wind": "微风",
           "night_weather": "小雪",
-          "night_temp": "-11"
+          "night_temp": "-10"
         },
         {
           "date": "2026-12-31",
           "day_weather": "中雪",
-          "day_temp": "-3",
+          "day_temp": "-6",
           "day_wind": "微风",
           "night_weather": "小雪",
-          "night_temp": "-24"
+          "night_temp": "-26"
         },
         {
           "date": "2027-01-01",
           "day_weather": "阴",
-          "day_temp": "-12",
+          "day_temp": "-17",
           "day_wind": "微风",
           "night_weather": "阴",
-          "night_temp": "-28"
+          "night_temp": "-25"
         },
         {
           "date": "2027-01-02",
           "day_weather": "阴",
-          "day_temp": "-18",
+          "day_temp": "-15",
           "day_wind": "微风",
           "night_weather": "阴",
-          "night_temp": "-30"
+          "night_temp": "-22"
+        },
+        {
+          "date": "2027-01-03",
+          "day_weather": "小雪",
+          "day_temp": "-13",
+          "day_wind": "微风",
+          "night_weather": "小雪",
+          "night_temp": "-21"
         }
       ]
     },
@@ -75,20 +75,12 @@
       "key": "erdao",
       "label": "二道站（长白山北景区/二道白河）",
       "role": "北坡核心气象站",
-      "publish_time": "2026-12-28 04:05",
-      "temp": "-13.0",
+      "publish_time": "2026-12-28 08:25",
+      "temp": "-12.9",
       "weather": "",
       "wind_dir": "西南风",
-      "wind_power": "3级",
+      "wind_power": "微风",
       "days": [
-        {
-          "date": "2026-12-27",
-          "day_weather": "",
-          "day_temp": "",
-          "day_wind": "",
-          "night_weather": "小雪",
-          "night_temp": "-17"
-        },
         {
           "date": "2026-12-28",
           "day_weather": "多云",
@@ -100,9 +92,9 @@
         {
           "date": "2026-12-29",
           "day_weather": "多云",
-          "day_temp": "-9",
+          "day_temp": "-8",
           "day_wind": "3~4级",
-          "night_weather": "阴",
+          "night_weather": "多云",
           "night_temp": "-19"
         },
         {
@@ -111,12 +103,12 @@
           "day_temp": "-2",
           "day_wind": "微风",
           "night_weather": "小雪",
-          "night_temp": "-13"
+          "night_temp": "-11"
         },
         {
           "date": "2026-12-31",
           "day_weather": "中雪",
-          "day_temp": "-2",
+          "day_temp": "-6",
           "day_wind": "微风",
           "night_weather": "小雪",
           "night_temp": "-26"
@@ -124,18 +116,26 @@
         {
           "date": "2027-01-01",
           "day_weather": "阴",
-          "day_temp": "-14",
+          "day_temp": "-17",
+          "day_wind": "微风",
+          "night_weather": "阴",
+          "night_temp": "-24"
+        },
+        {
+          "date": "2027-01-02",
+          "day_weather": "阴",
+          "day_temp": "-15",
           "day_wind": "微风",
           "night_weather": "阴",
           "night_temp": "-27"
         },
         {
-          "date": "2027-01-02",
-          "day_weather": "多云",
+          "date": "2027-01-03",
+          "day_weather": "小雪",
           "day_temp": "-16",
           "day_wind": "微风",
-          "night_weather": "阴",
-          "night_temp": "-30"
+          "night_weather": "小雪",
+          "night_temp": "-23"
         }
       ]
     },
@@ -143,27 +143,19 @@
       "key": "shenyang",
       "label": "沈阳站（沈阳市区）",
       "role": "返程与滑雪参考",
-      "publish_time": "2026-12-28 04:05",
-      "temp": "-15.1",
+      "publish_time": "2026-12-28 08:25",
+      "temp": "-14.4",
       "weather": "",
-      "wind_dir": "东南风",
+      "wind_dir": "东北风",
       "wind_power": "微风",
       "days": [
         {
-          "date": "2026-12-27",
-          "day_weather": "",
-          "day_temp": "",
-          "day_wind": "",
-          "night_weather": "晴",
-          "night_temp": "-16"
-        },
-        {
           "date": "2026-12-28",
           "day_weather": "晴",
-          "day_temp": "-3",
+          "day_temp": "-4",
           "day_wind": "微风",
           "night_weather": "晴",
-          "night_temp": "-15"
+          "night_temp": "-16"
         },
         {
           "date": "2026-12-29",
@@ -171,15 +163,15 @@
           "day_temp": "-3",
           "day_wind": "微风",
           "night_weather": "晴",
-          "night_temp": "-12"
+          "night_temp": "-11"
         },
         {
           "date": "2026-12-30",
           "day_weather": "多云",
-          "day_temp": "3",
+          "day_temp": "4",
           "day_wind": "4~5级",
-          "night_weather": "中雪",
-          "night_temp": "-7"
+          "night_weather": "阵雪",
+          "night_temp": "-9"
         },
         {
           "date": "2026-12-31",
@@ -204,6 +196,14 @@
           "day_wind": "微风",
           "night_weather": "晴",
           "night_temp": "-20"
+        },
+        {
+          "date": "2027-01-03",
+          "day_weather": "晴",
+          "day_temp": "-6",
+          "day_wind": "微风",
+          "night_weather": "晴",
+          "night_temp": "-16"
         }
       ]
     }
@@ -212,11 +212,11 @@
     "elevation_m": 2189,
     "current": {
       "temp": -24,
-      "wind_kmh": 33,
+      "wind_kmh": 30,
       "wind_lv": 5,
-      "gust_kmh": 79,
+      "gust_kmh": 76,
       "gust_lv": 9,
-      "weather_code": 73
+      "weather_code": 2
     },
     "days": [
       {
@@ -224,13 +224,13 @@
         "weather_code": 73,
         "temp_min": -25,
         "temp_max": -23,
-        "wind_max_kmh": 33,
+        "wind_max_kmh": 35,
         "wind_max_lv": 5,
         "gust_max_kmh": 80,
         "gust_max_lv": 9,
         "day_gust_max_kmh": 76,
         "day_gust_max_lv": 9,
-        "snow_sum_cm": 1.68,
+        "snow_sum_cm": 1.47,
         "vis_min_km": 0.1,
         "low_cloud_avg": 45,
         "prob": {
@@ -240,7 +240,7 @@
           "tag": "🔴 关闭风险极高",
           "reasons": [
             "白天瞬时阵风 76km/h (9级·极高风险)",
-            "小雪 1.7cm",
+            "小雪 1.5cm",
             "低能见度 (0.1km·易起雾)"
           ]
         },
@@ -256,8 +256,8 @@
           },
           {
             "hour": "11:00",
-            "temp": -23,
-            "wind_lv": 5,
+            "temp": -24,
+            "wind_lv": 4,
             "gust_kmh": 71,
             "gust_lv": 8,
             "snow_cm": 0.0,
@@ -286,7 +286,7 @@
       {
         "date": "2026-12-29",
         "weather_code": 2,
-        "temp_min": -26,
+        "temp_min": -25,
         "temp_max": -20,
         "wind_max_kmh": 36,
         "wind_max_lv": 5,
@@ -337,8 +337,8 @@
           },
           {
             "hour": "15:00",
-            "temp": -22,
-            "wind_lv": 5,
+            "temp": -23,
+            "wind_lv": 4,
             "gust_kmh": 81,
             "gust_lv": 9,
             "snow_cm": 0.0,
