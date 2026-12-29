@@ -1,17 +1,17 @@
 {
-  "updated_at_bj": "2026-12-29 10:21",
-  "updated_iso": "2026-12-29T10:21:54.399448+08:00",
+  "updated_at_bj": "2026-12-29 12:21",
+  "updated_iso": "2026-12-29T12:21:21.652167+08:00",
   "nmc_alerts": [],
   "nmc_stations": [
     {
       "key": "donggang",
       "label": "东岗站（长白山西景区/松江河）",
       "role": "西坡核心气象站",
-      "publish_time": "2026-12-29 09:45",
-      "temp": "-11.4",
+      "publish_time": "2026-12-29 11:45",
+      "temp": "-10.3",
       "weather": "",
-      "wind_dir": "西南风",
-      "wind_power": "3级",
+      "wind_dir": "西北风",
+      "wind_power": "4级",
       "days": [
         {
           "date": "2026-12-29",
@@ -75,11 +75,11 @@
       "key": "erdao",
       "label": "二道站（长白山北景区/二道白河）",
       "role": "北坡核心气象站",
-      "publish_time": "2026-12-29 09:45",
-      "temp": "-10.8",
+      "publish_time": "2026-12-29 11:50",
+      "temp": "-9.5",
       "weather": "",
-      "wind_dir": "西北风",
-      "wind_power": "4级",
+      "wind_dir": "西南风",
+      "wind_power": "3级",
       "days": [
         {
           "date": "2026-12-29",
@@ -143,8 +143,8 @@
       "key": "shenyang",
       "label": "沈阳站（沈阳市区）",
       "role": "返程与滑雪参考",
-      "publish_time": "2026-12-29 09:45",
-      "temp": "-7.3",
+      "publish_time": "2026-12-29 11:50",
+      "temp": "-3.8",
       "weather": "",
       "wind_dir": "东南风",
       "wind_power": "微风",
@@ -212,9 +212,9 @@
     "elevation_m": 2189,
     "current": {
       "temp": -23,
-      "wind_kmh": 33,
+      "wind_kmh": 35,
       "wind_lv": 5,
-      "gust_kmh": 83,
+      "gust_kmh": 85,
       "gust_lv": 9,
       "weather_code": 2
     },
