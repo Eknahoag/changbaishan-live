@@ -1,6 +1,6 @@
 {
-  "updated_at_bj": "2026-12-30 10:55",
-  "updated_iso": "2026-12-30T10:55:11.373265+08:00",
+  "updated_at_bj": "2026-12-30 11:20",
+  "updated_iso": "2026-12-30T11:20:34.303437+08:00",
   "nmc_alerts": [],
   "nmc_stations": [
     {
@@ -211,10 +211,10 @@
   "tianchi": {
     "elevation_m": 2189,
     "current": {
-      "temp": -16,
-      "wind_kmh": 33,
+      "temp": -15,
+      "wind_kmh": 34,
       "wind_lv": 5,
-      "gust_kmh": 78,
+      "gust_kmh": 80,
       "gust_lv": 9,
       "weather_code": 1
     },
