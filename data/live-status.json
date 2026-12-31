@@ -1,6 +1,6 @@
 {
-  "updated_at_bj": "2026-12-31 11:50",
-  "updated_iso": "2026-12-31T11:50:21.233340+08:00",
+  "updated_at_bj": "2026-12-31 13:37",
+  "updated_iso": "2026-12-31T13:37:35.160283+08:00",
   "nmc_alerts": [
     {
       "station_key": "donggang",
@@ -28,9 +28,9 @@
       "key": "donggang",
       "label": "东岗站（长白山西景区/松江河）",
       "role": "西坡核心气象站",
-      "publish_time": "2026-12-31 11:15",
-      "temp": "-13.7",
-      "weather": "小雪",
+      "publish_time": "2026-12-31 13:05",
+      "temp": "-14.1",
+      "weather": "",
       "wind_dir": "西北风",
       "wind_power": "3级",
       "days": [
@@ -96,11 +96,11 @@
       "key": "erdao",
       "label": "二道站（长白山北景区/二道白河）",
       "role": "北坡核心气象站",
-      "publish_time": "2026-12-31 11:15",
-      "temp": "-12.1",
+      "publish_time": "2026-12-31 13:05",
+      "temp": "-12.8",
       "weather": "",
-      "wind_dir": "西北风",
-      "wind_power": "5级",
+      "wind_dir": "西南风",
+      "wind_power": "3级",
       "days": [
         {
           "date": "2026-12-31",
@@ -164,11 +164,11 @@
       "key": "shenyang",
       "label": "沈阳站（沈阳市区）",
       "role": "返程与滑雪参考",
-      "publish_time": "2026-12-31 11:15",
-      "temp": "-9.4",
+      "publish_time": "2026-12-31 13:05",
+      "temp": "-9.5",
       "weather": "",
       "wind_dir": "西北风",
-      "wind_power": "4级",
+      "wind_power": "3级",
       "days": [
         {
           "date": "2026-12-31",
@@ -232,12 +232,12 @@
   "tianchi": {
     "elevation_m": 2189,
     "current": {
-      "temp": -23,
+      "temp": -25,
       "wind_kmh": 32,
       "wind_lv": 5,
       "gust_kmh": 76,
       "gust_lv": 9,
-      "weather_code": 1
+      "weather_code": 0
     },
     "days": [
       {
@@ -251,9 +251,9 @@
         "gust_max_lv": 10,
         "day_gust_max_kmh": 76,
         "day_gust_max_lv": 9,
-        "snow_sum_cm": 1.75,
+        "snow_sum_cm": 1.82,
         "vis_min_km": 0.1,
-        "low_cloud_avg": 49,
+        "low_cloud_avg": 50,
         "prob": {
           "west_prob": 12,
           "north_prob": 22,
@@ -268,7 +268,7 @@
         "slots": [
           {
             "hour": "09:00",
-            "temp": -21,
+            "temp": -20,
             "wind_lv": 5,
             "gust_kmh": 74,
             "gust_lv": 8,
@@ -315,7 +315,7 @@
         "gust_max_lv": 9,
         "day_gust_max_kmh": 76,
         "day_gust_max_lv": 9,
-        "snow_sum_cm": 0.21,
+        "snow_sum_cm": 0.49,
         "vis_min_km": 0.6,
         "low_cloud_avg": 31,
         "prob": {
@@ -369,18 +369,18 @@
       },
       {
         "date": "2027-01-02",
-        "weather_code": 2,
+        "weather_code": 71,
         "temp_min": -31,
-        "temp_max": -28,
+        "temp_max": -29,
         "wind_max_kmh": 32,
         "wind_max_lv": 5,
         "gust_max_kmh": 77,
         "gust_max_lv": 9,
         "day_gust_max_kmh": 74,
         "day_gust_max_lv": 8,
-        "snow_sum_cm": 0.0,
+        "snow_sum_cm": 0.14,
         "vis_min_km": 0.8,
-        "low_cloud_avg": 5,
+        "low_cloud_avg": 13,
         "prob": {
           "west_prob": 44,
           "north_prob": 54,
@@ -403,7 +403,7 @@
           },
           {
             "hour": "11:00",
-            "temp": -28,
+            "temp": -29,
             "wind_lv": 4,
             "gust_kmh": 72,
             "gust_lv": 8,
@@ -412,7 +412,7 @@
           },
           {
             "hour": "13:00",
-            "temp": -28,
+            "temp": -30,
             "wind_lv": 4,
             "gust_kmh": 74,
             "gust_lv": 8,
@@ -421,7 +421,7 @@
           },
           {
             "hour": "15:00",
-            "temp": -29,
+            "temp": -30,
             "wind_lv": 4,
             "gust_kmh": 71,
             "gust_lv": 8,
@@ -433,9 +433,9 @@
       {
         "date": "2027-01-03",
         "weather_code": 71,
-        "temp_min": -30,
+        "temp_min": -29,
         "temp_max": -24,
-        "wind_max_kmh": 20,
+        "wind_max_kmh": 24,
         "wind_max_lv": 4,
         "gust_max_kmh": 57,
         "gust_max_lv": 7,
@@ -443,7 +443,7 @@
         "day_gust_max_lv": 7,
         "snow_sum_cm": 0.49,
         "vis_min_km": 0.5,
-        "low_cloud_avg": 82,
+        "low_cloud_avg": 38,
         "prob": {
           "west_prob": 60,
           "north_prob": 70,
@@ -457,8 +457,8 @@
         "slots": [
           {
             "hour": "09:00",
-            "temp": -25,
-            "wind_lv": 3,
+            "temp": -26,
+            "wind_lv": 4,
             "gust_kmh": 50,
             "gust_lv": 7,
             "snow_cm": 0.0,
@@ -466,8 +466,8 @@
           },
           {
             "hour": "11:00",
-            "temp": -24,
-            "wind_lv": 3,
+            "temp": -25,
+            "wind_lv": 4,
             "gust_kmh": 55,
             "gust_lv": 7,
             "snow_cm": 0.0,
