@@ -1,17 +1,17 @@
 {
-  "updated_at_bj": "2027-01-01 08:26",
-  "updated_iso": "2027-01-01T08:26:11.743400+08:00",
+  "updated_at_bj": "2027-01-01 11:02",
+  "updated_iso": "2027-01-01T11:02:13.167506+08:00",
   "nmc_alerts": [],
   "nmc_stations": [
     {
       "key": "donggang",
       "label": "东岗站（长白山西景区/松江河）",
       "role": "西坡核心气象站",
-      "publish_time": "2027-01-01 07:50",
-      "temp": "-22.6",
+      "publish_time": "2027-01-01 10:30",
+      "temp": "-20.0",
       "weather": "",
       "wind_dir": "西南风",
-      "wind_power": "微风",
+      "wind_power": "3级",
       "days": [
         {
           "date": "2027-01-01",
@@ -75,8 +75,8 @@
       "key": "erdao",
       "label": "二道站（长白山北景区/二道白河）",
       "role": "北坡核心气象站",
-      "publish_time": "2027-01-01 07:50",
-      "temp": "-22.9",
+      "publish_time": "2027-01-01 10:30",
+      "temp": "-19.3",
       "weather": "",
       "wind_dir": "西南风",
       "wind_power": "3级",
@@ -143,8 +143,8 @@
       "key": "shenyang",
       "label": "沈阳站（沈阳市区）",
       "role": "返程与滑雪参考",
-      "publish_time": "2027-01-01 07:50",
-      "temp": "-18.0",
+      "publish_time": "2027-01-01 10:30",
+      "temp": "-13.2",
       "weather": "",
       "wind_dir": "西南风",
       "wind_power": "微风",
@@ -213,10 +213,10 @@
     "current": {
       "temp": -30,
       "wind_kmh": 29,
-      "wind_lv": 4,
-      "gust_kmh": 72,
+      "wind_lv": 5,
+      "gust_kmh": 70,
       "gust_lv": 8,
-      "weather_code": 2
+      "weather_code": 1
     },
     "days": [
       {
@@ -224,7 +224,7 @@
         "weather_code": 71,
         "temp_min": -33,
         "temp_max": -29,
-        "wind_max_kmh": 35,
+        "wind_max_kmh": 34,
         "wind_max_lv": 5,
         "gust_max_kmh": 76,
         "gust_max_lv": 9,
@@ -232,7 +232,7 @@
         "day_gust_max_lv": 8,
         "snow_sum_cm": 0.77,
         "vis_min_km": 0.4,
-        "low_cloud_avg": 27,
+        "low_cloud_avg": 25,
         "prob": {
           "west_prob": 26,
           "north_prob": 36,
@@ -296,7 +296,7 @@
         "day_gust_max_lv": 9,
         "snow_sum_cm": 0.21,
         "vis_min_km": 0.9,
-        "low_cloud_avg": 14,
+        "low_cloud_avg": 12,
         "prob": {
           "west_prob": 30,
           "north_prob": 40,
