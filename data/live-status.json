@@ -1,14 +1,14 @@
 {
-  "updated_at_bj": "2027-01-01 11:38",
-  "updated_iso": "2027-01-01T11:38:28.525336+08:00",
+  "updated_at_bj": "2027-01-01 11:58",
+  "updated_iso": "2027-01-01T11:58:48.196910+08:00",
   "nmc_alerts": [],
   "nmc_stations": [
     {
       "key": "donggang",
       "label": "东岗站（长白山西景区/松江河）",
       "role": "西坡核心气象站",
-      "publish_time": "2027-01-01 11:05",
-      "temp": "-19.7",
+      "publish_time": "2027-01-01 11:25",
+      "temp": "-19.1",
       "weather": "",
       "wind_dir": "西南风",
       "wind_power": "3级",
@@ -75,8 +75,8 @@
       "key": "erdao",
       "label": "二道站（长白山北景区/二道白河）",
       "role": "北坡核心气象站",
-      "publish_time": "2027-01-01 11:05",
-      "temp": "-19.4",
+      "publish_time": "2027-01-01 11:25",
+      "temp": "-18.6",
       "weather": "",
       "wind_dir": "西南风",
       "wind_power": "3级",
@@ -143,11 +143,11 @@
       "key": "shenyang",
       "label": "沈阳站（沈阳市区）",
       "role": "返程与滑雪参考",
-      "publish_time": "2027-01-01 11:05",
-      "temp": "-12.7",
+      "publish_time": "2027-01-01 11:25",
+      "temp": "-12.5",
       "weather": "",
       "wind_dir": "西南风",
-      "wind_power": "3级",
+      "wind_power": "微风",
       "days": [
         {
           "date": "2027-01-01",
@@ -211,8 +211,8 @@
   "tianchi": {
     "elevation_m": 2189,
     "current": {
-      "temp": -30,
-      "wind_kmh": 30,
+      "temp": -29,
+      "wind_kmh": 29,
       "wind_lv": 5,
       "gust_kmh": 70,
       "gust_lv": 8,
