@@ -1,17 +1,17 @@
 {
-  "updated_at_bj": "2027-01-02 11:39",
-  "updated_iso": "2027-01-02T11:39:55.344995+08:00",
+  "updated_at_bj": "2027-01-02 13:26",
+  "updated_iso": "2027-01-02T13:26:56.502664+08:00",
   "nmc_alerts": [],
   "nmc_stations": [
     {
       "key": "donggang",
       "label": "东岗站（长白山西景区/松江河）",
       "role": "西坡核心气象站",
-      "publish_time": "2027-01-02 11:05",
-      "temp": "-19.4",
+      "publish_time": "2027-01-02 12:55",
+      "temp": "-19.2",
       "weather": "",
       "wind_dir": "西北风",
-      "wind_power": "微风",
+      "wind_power": "3级",
       "days": [
         {
           "date": "2027-01-02",
@@ -75,8 +75,8 @@
       "key": "erdao",
       "label": "二道站（长白山北景区/二道白河）",
       "role": "北坡核心气象站",
-      "publish_time": "2027-01-02 11:05",
-      "temp": "-19.2",
+      "publish_time": "2027-01-02 12:55",
+      "temp": "-19.3",
       "weather": "",
       "wind_dir": "西北风",
       "wind_power": "3级",
@@ -143,10 +143,10 @@
       "key": "shenyang",
       "label": "沈阳站（沈阳市区）",
       "role": "返程与滑雪参考",
-      "publish_time": "2027-01-02 11:05",
-      "temp": "-11.3",
+      "publish_time": "2027-01-02 12:50",
+      "temp": "-10.4",
       "weather": "",
-      "wind_dir": "西北风",
+      "wind_dir": "西南风",
       "wind_power": "微风",
       "days": [
         {
@@ -212,9 +212,9 @@
     "elevation_m": 2189,
     "current": {
       "temp": -30,
-      "wind_kmh": 29,
+      "wind_kmh": 28,
       "wind_lv": 4,
-      "gust_kmh": 75,
+      "gust_kmh": 73,
       "gust_lv": 8,
       "weather_code": 0
     },
@@ -234,8 +234,8 @@
         "vis_min_km": 0.7,
         "low_cloud_avg": 15,
         "prob": {
-          "west_prob": 30,
-          "north_prob": 40,
+          "west_prob": 22,
+          "north_prob": 32,
           "level": "low",
           "tag": "🔴 关闭风险极高",
           "reasons": [
@@ -287,7 +287,7 @@
         "weather_code": 2,
         "temp_min": -28,
         "temp_max": -24,
-        "wind_max_kmh": 24,
+        "wind_max_kmh": 23,
         "wind_max_lv": 4,
         "gust_max_kmh": 63,
         "gust_max_lv": 8,
@@ -349,7 +349,7 @@
         "weather_code": 2,
         "temp_min": -27,
         "temp_max": -24,
-        "wind_max_kmh": 26,
+        "wind_max_kmh": 25,
         "wind_max_lv": 4,
         "gust_max_kmh": 57,
         "gust_max_lv": 7,
@@ -357,7 +357,7 @@
         "day_gust_max_lv": 7,
         "snow_sum_cm": 0.0,
         "vis_min_km": 0.3,
-        "low_cloud_avg": 49,
+        "low_cloud_avg": 50,
         "prob": {
           "west_prob": 60,
           "north_prob": 70,
@@ -410,9 +410,9 @@
       {
         "date": "2027-01-05",
         "weather_code": 45,
-        "temp_min": -29,
+        "temp_min": -27,
         "temp_max": -22,
-        "wind_max_kmh": 16,
+        "wind_max_kmh": 20,
         "wind_max_lv": 3,
         "gust_max_kmh": 49,
         "gust_max_lv": 6,
@@ -420,7 +420,7 @@
         "day_gust_max_lv": 6,
         "snow_sum_cm": 0.0,
         "vis_min_km": 7.4,
-        "low_cloud_avg": 12,
+        "low_cloud_avg": 9,
         "prob": {
           "west_prob": 88,
           "north_prob": 95,
@@ -434,7 +434,7 @@
           {
             "hour": "09:00",
             "temp": -24,
-            "wind_lv": 2,
+            "wind_lv": 3,
             "gust_kmh": 46,
             "gust_lv": 6,
             "snow_cm": 0.0,
@@ -443,7 +443,7 @@
           {
             "hour": "11:00",
             "temp": -22,
-            "wind_lv": 2,
+            "wind_lv": 3,
             "gust_kmh": 44,
             "gust_lv": 6,
             "snow_cm": 0.0,
@@ -452,7 +452,7 @@
           {
             "hour": "13:00",
             "temp": -22,
-            "wind_lv": 2,
+            "wind_lv": 3,
             "gust_kmh": 41,
             "gust_lv": 6,
             "snow_cm": 0.0,
